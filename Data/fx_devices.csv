@@ -1,0 +1,2001 @@
+device_id,user_id,ip_address,os,city,latitude,longitude
+device_0000,user_0736,156.149.56.28,Android,Abuja,9.0579,7.4951
+device_0000,user_1536,197.148.229.117,Android,Kano,12.0022,8.5919
+device_0001,user_0818,172.200.90.62,Android,Ibadan,7.3775,3.947
+device_0001,user_0772,186.242.116.113,Windows,Abuja,9.0579,7.4951
+device_0002,user_0012,212.121.73.211,Windows,Abuja,9.0579,7.4951
+device_0002,user_0914,148.222.189.143,Android,Enugu,6.5247,7.5186
+device_0003,user_1931,157.249.138.183,Android,Lagos,6.5244,3.3792
+device_0003,user_1583,49.116.252.221,Android,Ibadan,7.3775,3.947
+device_0004,user_0920,192.199.242.55,Windows,Lagos,6.5244,3.3792
+device_0004,user_0824,50.22.103.131,Windows,Ibadan,7.3775,3.947
+device_0005,user_0370,24.129.125.81,Android,Enugu,6.5247,7.5186
+device_0005,user_1314,194.106.204.133,Windows,Kaduna,10.5105,7.4165
+device_0006,user_0331,14.244.239.49,Android,Kano,12.0022,8.5919
+device_0006,user_1629,78.96.229.67,Windows,Port Harcourt,4.8156,7.0498
+device_0007,user_0260,101.151.250.106,iOS,Enugu,6.5247,7.5186
+device_0007,user_1813,75.194.189.200,Android,Kano,12.0022,8.5919
+device_0008,user_1894,116.164.122.32,iOS,Ibadan,7.3775,3.947
+device_0008,user_1228,138.20.244.218,Android,Abuja,9.0579,7.4951
+device_0009,user_0696,212.236.135.35,Android,Enugu,6.5247,7.5186
+device_0009,user_0686,167.244.152.64,iOS,Benin City,6.3382,5.6258
+device_0010,user_0949,150.149.74.181,Android,Kano,12.0022,8.5919
+device_0010,user_0386,192.200.244.195,Windows,Kaduna,10.5105,7.4165
+device_0011,user_1915,199.59.13.228,iOS,Abuja,9.0579,7.4951
+device_0011,user_0820,177.194.113.98,Windows,Abuja,9.0579,7.4951
+device_0012,user_0467,107.163.220.29,Windows,Kano,12.0022,8.5919
+device_0012,user_1438,198.94.26.171,Windows,Benin City,6.3382,5.6258
+device_0013,user_0068,68.170.189.218,Windows,Ibadan,7.3775,3.947
+device_0013,user_1495,198.187.22.207,Android,Abuja,9.0579,7.4951
+device_0014,user_1127,17.226.72.57,iOS,Ibadan,7.3775,3.947
+device_0014,user_1781,192.55.205.37,Android,Abuja,9.0579,7.4951
+device_0015,user_1184,78.108.212.146,iOS,Abuja,9.0579,7.4951
+device_0015,user_0199,194.98.198.36,iOS,Kano,12.0022,8.5919
+device_0016,user_0215,45.196.73.247,Android,Benin City,6.3382,5.6258
+device_0016,user_1969,191.3.164.249,iOS,Benin City,6.3382,5.6258
+device_0017,user_0211,146.0.201.85,Windows,Ibadan,7.3775,3.947
+device_0017,user_0507,184.67.76.170,Windows,Kano,12.0022,8.5919
+device_0018,user_0015,214.93.6.50,Windows,Abuja,9.0579,7.4951
+device_0018,user_1521,209.144.39.123,Windows,Port Harcourt,4.8156,7.0498
+device_0019,user_0883,165.179.146.97,Android,Ibadan,7.3775,3.947
+device_0019,user_0331,128.37.58.141,iOS,Kaduna,10.5105,7.4165
+device_0020,user_0716,156.184.214.245,Windows,Kano,12.0022,8.5919
+device_0020,user_1900,162.226.208.60,Windows,Ibadan,7.3775,3.947
+device_0021,user_0550,128.37.103.109,Android,Benin City,6.3382,5.6258
+device_0021,user_1624,16.122.244.51,Android,Ibadan,7.3775,3.947
+device_0022,user_0941,208.136.243.4,iOS,Benin City,6.3382,5.6258
+device_0022,user_0255,103.55.162.150,Android,Kano,12.0022,8.5919
+device_0023,user_0991,49.50.19.189,Windows,Ibadan,7.3775,3.947
+device_0023,user_1789,212.119.23.225,Android,Benin City,6.3382,5.6258
+device_0024,user_0727,137.21.221.66,iOS,Kaduna,10.5105,7.4165
+device_0024,user_0879,211.189.238.224,Android,Kaduna,10.5105,7.4165
+device_0025,user_0814,133.34.90.244,Android,Kano,12.0022,8.5919
+device_0025,user_1195,215.49.145.35,Windows,Ibadan,7.3775,3.947
+device_0026,user_0648,144.124.235.177,Windows,Kano,12.0022,8.5919
+device_0026,user_0999,219.184.139.165,Windows,Enugu,6.5247,7.5186
+device_0027,user_1521,189.176.202.226,iOS,Enugu,6.5247,7.5186
+device_0027,user_0470,43.229.105.115,Android,Ibadan,7.3775,3.947
+device_0028,user_1407,145.135.10.213,Android,Kaduna,10.5105,7.4165
+device_0028,user_0689,42.203.68.58,Android,Lagos,6.5244,3.3792
+device_0029,user_1612,131.192.98.94,Windows,Port Harcourt,4.8156,7.0498
+device_0029,user_0699,154.21.55.139,Windows,Port Harcourt,4.8156,7.0498
+device_0030,user_0506,198.172.253.184,Windows,Enugu,6.5247,7.5186
+device_0030,user_0991,157.168.28.24,iOS,Abuja,9.0579,7.4951
+device_0031,user_1009,213.242.172.100,Windows,Enugu,6.5247,7.5186
+device_0031,user_1550,221.235.38.94,Windows,Kaduna,10.5105,7.4165
+device_0032,user_0803,198.247.226.168,Windows,Kano,12.0022,8.5919
+device_0032,user_0830,194.115.161.13,Windows,Lagos,6.5244,3.3792
+device_0033,user_1348,147.157.186.150,Windows,Abuja,9.0579,7.4951
+device_0033,user_0213,198.85.197.197,Windows,Kano,12.0022,8.5919
+device_0034,user_1231,132.20.62.165,Android,Benin City,6.3382,5.6258
+device_0034,user_0168,42.42.146.166,iOS,Kano,12.0022,8.5919
+device_0035,user_1353,8.80.106.210,iOS,Port Harcourt,4.8156,7.0498
+device_0035,user_1303,17.229.160.244,Windows,Lagos,6.5244,3.3792
+device_0036,user_0977,198.51.137.142,Windows,Kano,12.0022,8.5919
+device_0036,user_1328,36.110.65.112,Windows,Port Harcourt,4.8156,7.0498
+device_0037,user_0145,52.67.221.51,Windows,Abuja,9.0579,7.4951
+device_0037,user_1798,165.94.236.3,Windows,Kano,12.0022,8.5919
+device_0038,user_0515,169.195.7.7,Android,Ibadan,7.3775,3.947
+device_0038,user_1113,123.246.199.130,Android,Benin City,6.3382,5.6258
+device_0039,user_0452,49.237.186.183,Windows,Lagos,6.5244,3.3792
+device_0039,user_0059,156.221.130.203,iOS,Benin City,6.3382,5.6258
+device_0040,user_1334,198.69.160.216,Android,Lagos,6.5244,3.3792
+device_0040,user_0527,130.105.77.51,iOS,Benin City,6.3382,5.6258
+device_0041,user_1250,214.165.175.218,Android,Ibadan,7.3775,3.947
+device_0041,user_1023,180.38.192.148,Windows,Ibadan,7.3775,3.947
+device_0042,user_0473,24.139.17.240,Android,Abuja,9.0579,7.4951
+device_0042,user_1564,106.187.3.114,Android,Kaduna,10.5105,7.4165
+device_0043,user_1686,178.59.152.253,Android,Port Harcourt,4.8156,7.0498
+device_0043,user_0756,157.183.240.138,Windows,Kaduna,10.5105,7.4165
+device_0044,user_0781,202.214.60.109,iOS,Port Harcourt,4.8156,7.0498
+device_0044,user_1102,122.117.48.155,Android,Enugu,6.5247,7.5186
+device_0045,user_0432,191.111.4.166,Windows,Ibadan,7.3775,3.947
+device_0045,user_1824,14.239.84.112,iOS,Kano,12.0022,8.5919
+device_0046,user_1176,134.98.185.89,iOS,Benin City,6.3382,5.6258
+device_0046,user_1812,50.177.188.143,Android,Kaduna,10.5105,7.4165
+device_0047,user_0400,170.182.219.55,Android,Ibadan,7.3775,3.947
+device_0047,user_1302,197.166.237.110,iOS,Abuja,9.0579,7.4951
+device_0048,user_0056,179.72.87.125,Windows,Lagos,6.5244,3.3792
+device_0048,user_1002,48.7.91.249,Windows,Ibadan,7.3775,3.947
+device_0049,user_0185,169.9.83.142,Android,Ibadan,7.3775,3.947
+device_0049,user_0397,223.125.131.73,Windows,Abuja,9.0579,7.4951
+device_0050,user_0604,193.254.30.178,Android,Lagos,6.5244,3.3792
+device_0050,user_0787,139.10.253.209,Android,Abuja,9.0579,7.4951
+device_0051,user_0157,207.98.177.27,Android,Benin City,6.3382,5.6258
+device_0051,user_1810,149.166.247.197,iOS,Ibadan,7.3775,3.947
+device_0052,user_1716,47.70.109.177,Android,Kaduna,10.5105,7.4165
+device_0052,user_1382,187.220.242.217,Windows,Port Harcourt,4.8156,7.0498
+device_0053,user_1463,170.231.148.96,Android,Kaduna,10.5105,7.4165
+device_0053,user_0588,216.14.83.192,iOS,Kaduna,10.5105,7.4165
+device_0054,user_0465,165.154.236.225,Android,Ibadan,7.3775,3.947
+device_0054,user_1686,55.242.189.237,Windows,Abuja,9.0579,7.4951
+device_0055,user_0445,182.153.4.159,iOS,Enugu,6.5247,7.5186
+device_0055,user_1773,92.19.214.19,iOS,Enugu,6.5247,7.5186
+device_0056,user_0800,25.65.55.40,Windows,Kaduna,10.5105,7.4165
+device_0056,user_1766,162.128.21.137,Windows,Lagos,6.5244,3.3792
+device_0057,user_1511,54.70.193.124,Android,Abuja,9.0579,7.4951
+device_0057,user_1553,11.184.173.79,Windows,Enugu,6.5247,7.5186
+device_0058,user_1096,206.187.225.201,Android,Benin City,6.3382,5.6258
+device_0058,user_0928,139.41.71.188,Android,Ibadan,7.3775,3.947
+device_0059,user_1951,47.179.106.242,Windows,Ibadan,7.3775,3.947
+device_0059,user_1724,171.6.214.107,Android,Kaduna,10.5105,7.4165
+device_0060,user_1973,219.231.183.11,Android,Enugu,6.5247,7.5186
+device_0060,user_0016,188.234.97.212,iOS,Kano,12.0022,8.5919
+device_0061,user_1554,205.108.107.217,Android,Ibadan,7.3775,3.947
+device_0061,user_0730,188.177.150.133,Windows,Kaduna,10.5105,7.4165
+device_0062,user_0325,103.198.60.106,Android,Abuja,9.0579,7.4951
+device_0062,user_0994,194.123.152.45,Android,Lagos,6.5244,3.3792
+device_0063,user_1655,28.179.77.24,Android,Ibadan,7.3775,3.947
+device_0063,user_0612,37.243.24.60,iOS,Enugu,6.5247,7.5186
+device_0064,user_0545,48.21.231.241,Android,Kaduna,10.5105,7.4165
+device_0064,user_0595,146.110.205.146,Android,Enugu,6.5247,7.5186
+device_0065,user_0920,193.32.148.203,iOS,Port Harcourt,4.8156,7.0498
+device_0065,user_1731,163.26.20.94,iOS,Lagos,6.5244,3.3792
+device_0066,user_0841,65.128.161.197,iOS,Kano,12.0022,8.5919
+device_0066,user_1225,35.238.125.170,iOS,Kano,12.0022,8.5919
+device_0067,user_0343,93.106.110.17,Android,Kaduna,10.5105,7.4165
+device_0067,user_1876,2.22.154.1,iOS,Ibadan,7.3775,3.947
+device_0068,user_1546,163.80.212.44,Android,Ibadan,7.3775,3.947
+device_0068,user_0858,211.6.178.103,Windows,Lagos,6.5244,3.3792
+device_0069,user_1423,137.154.65.197,Android,Benin City,6.3382,5.6258
+device_0069,user_1241,183.225.101.140,Windows,Lagos,6.5244,3.3792
+device_0070,user_0444,188.62.9.235,Windows,Kaduna,10.5105,7.4165
+device_0070,user_1788,219.94.24.90,Android,Port Harcourt,4.8156,7.0498
+device_0071,user_0221,87.151.222.24,Android,Abuja,9.0579,7.4951
+device_0071,user_1406,155.190.12.145,Windows,Abuja,9.0579,7.4951
+device_0072,user_1904,62.89.115.203,Windows,Abuja,9.0579,7.4951
+device_0072,user_0591,211.235.25.134,iOS,Ibadan,7.3775,3.947
+device_0073,user_1030,130.149.215.48,Windows,Abuja,9.0579,7.4951
+device_0073,user_1295,154.115.195.252,Windows,Ibadan,7.3775,3.947
+device_0074,user_1762,218.65.29.40,Windows,Lagos,6.5244,3.3792
+device_0074,user_1017,161.161.142.136,iOS,Abuja,9.0579,7.4951
+device_0075,user_0015,208.169.133.206,iOS,Benin City,6.3382,5.6258
+device_0075,user_1447,170.14.184.182,Windows,Ibadan,7.3775,3.947
+device_0076,user_0523,212.227.139.95,Android,Benin City,6.3382,5.6258
+device_0076,user_0802,198.153.88.148,iOS,Kano,12.0022,8.5919
+device_0077,user_1776,207.55.29.189,Windows,Port Harcourt,4.8156,7.0498
+device_0077,user_0020,61.13.56.168,iOS,Kano,12.0022,8.5919
+device_0078,user_1713,216.40.50.187,Android,Benin City,6.3382,5.6258
+device_0078,user_1962,130.0.253.39,iOS,Lagos,6.5244,3.3792
+device_0079,user_0227,209.113.182.87,Android,Abuja,9.0579,7.4951
+device_0079,user_1007,191.142.212.130,Windows,Ibadan,7.3775,3.947
+device_0080,user_1808,186.51.248.163,Android,Kano,12.0022,8.5919
+device_0080,user_1311,213.225.17.231,Android,Benin City,6.3382,5.6258
+device_0081,user_0808,196.82.170.155,iOS,Ibadan,7.3775,3.947
+device_0081,user_1157,128.225.102.218,Android,Kano,12.0022,8.5919
+device_0082,user_1306,179.109.28.33,Windows,Kaduna,10.5105,7.4165
+device_0082,user_0403,78.37.178.35,Windows,Kano,12.0022,8.5919
+device_0083,user_1688,20.92.224.23,Windows,Lagos,6.5244,3.3792
+device_0083,user_1089,211.59.198.165,Windows,Kano,12.0022,8.5919
+device_0084,user_1672,150.117.192.40,Android,Abuja,9.0579,7.4951
+device_0084,user_1627,200.155.161.75,Android,Kano,12.0022,8.5919
+device_0085,user_0436,144.209.32.101,Windows,Abuja,9.0579,7.4951
+device_0085,user_0828,27.81.210.228,iOS,Port Harcourt,4.8156,7.0498
+device_0086,user_0933,177.82.245.104,Windows,Kano,12.0022,8.5919
+device_0086,user_0258,213.215.24.16,Windows,Ibadan,7.3775,3.947
+device_0087,user_1989,142.18.70.33,Android,Benin City,6.3382,5.6258
+device_0087,user_0102,115.176.160.6,Windows,Kano,12.0022,8.5919
+device_0088,user_0992,39.127.106.98,iOS,Kaduna,10.5105,7.4165
+device_0088,user_1590,133.32.237.128,Android,Lagos,6.5244,3.3792
+device_0089,user_0768,128.154.184.197,iOS,Enugu,6.5247,7.5186
+device_0089,user_1124,208.71.238.85,Android,Lagos,6.5244,3.3792
+device_0090,user_1221,180.190.44.175,Android,Benin City,6.3382,5.6258
+device_0090,user_0812,89.23.3.26,Android,Kano,12.0022,8.5919
+device_0091,user_0225,202.45.137.244,Windows,Kaduna,10.5105,7.4165
+device_0091,user_0942,198.119.210.45,Windows,Enugu,6.5247,7.5186
+device_0092,user_0462,177.67.215.61,Android,Lagos,6.5244,3.3792
+device_0092,user_0236,70.73.191.108,Windows,Abuja,9.0579,7.4951
+device_0093,user_1049,222.250.25.8,Windows,Port Harcourt,4.8156,7.0498
+device_0093,user_1144,96.2.98.163,iOS,Lagos,6.5244,3.3792
+device_0094,user_1933,161.112.210.63,iOS,Port Harcourt,4.8156,7.0498
+device_0094,user_0505,128.125.2.228,Android,Port Harcourt,4.8156,7.0498
+device_0095,user_1205,38.176.215.154,iOS,Kano,12.0022,8.5919
+device_0095,user_1734,14.149.244.119,iOS,Lagos,6.5244,3.3792
+device_0096,user_0813,62.138.87.58,Windows,Ibadan,7.3775,3.947
+device_0096,user_0766,214.50.3.158,Windows,Ibadan,7.3775,3.947
+device_0097,user_0633,208.122.87.54,iOS,Abuja,9.0579,7.4951
+device_0097,user_1566,148.55.235.87,Windows,Enugu,6.5247,7.5186
+device_0098,user_1338,172.195.38.230,Android,Port Harcourt,4.8156,7.0498
+device_0098,user_0990,91.77.86.6,Android,Port Harcourt,4.8156,7.0498
+device_0099,user_1820,74.29.249.185,Android,Enugu,6.5247,7.5186
+device_0099,user_0617,11.37.143.14,Windows,Port Harcourt,4.8156,7.0498
+device_0100,user_1759,5.178.197.199,iOS,Benin City,6.3382,5.6258
+device_0100,user_0272,118.196.19.42,iOS,Ibadan,7.3775,3.947
+device_0101,user_1933,194.178.252.82,Windows,Port Harcourt,4.8156,7.0498
+device_0101,user_0231,159.142.117.158,iOS,Abuja,9.0579,7.4951
+device_0102,user_1443,164.75.94.82,iOS,Lagos,6.5244,3.3792
+device_0102,user_0767,202.184.243.227,Android,Ibadan,7.3775,3.947
+device_0103,user_1465,164.79.211.180,iOS,Kaduna,10.5105,7.4165
+device_0103,user_0495,194.7.112.216,Android,Kano,12.0022,8.5919
+device_0104,user_1047,187.92.242.67,Android,Ibadan,7.3775,3.947
+device_0104,user_1132,202.22.53.216,iOS,Ibadan,7.3775,3.947
+device_0105,user_1726,200.29.83.154,iOS,Benin City,6.3382,5.6258
+device_0105,user_0501,205.132.102.236,iOS,Abuja,9.0579,7.4951
+device_0106,user_1882,142.33.225.233,Windows,Benin City,6.3382,5.6258
+device_0106,user_0024,197.25.246.48,Windows,Enugu,6.5247,7.5186
+device_0107,user_1210,12.97.33.24,Android,Benin City,6.3382,5.6258
+device_0107,user_0287,50.5.130.80,iOS,Abuja,9.0579,7.4951
+device_0108,user_1651,1.140.24.94,Windows,Port Harcourt,4.8156,7.0498
+device_0108,user_0337,201.62.65.210,Android,Kano,12.0022,8.5919
+device_0109,user_1901,194.44.213.62,Windows,Abuja,9.0579,7.4951
+device_0109,user_1937,188.174.155.219,iOS,Enugu,6.5247,7.5186
+device_0110,user_1060,49.165.86.117,iOS,Benin City,6.3382,5.6258
+device_0110,user_1817,108.206.178.129,iOS,Abuja,9.0579,7.4951
+device_0111,user_0136,216.212.55.148,iOS,Ibadan,7.3775,3.947
+device_0111,user_0507,199.128.76.32,Windows,Lagos,6.5244,3.3792
+device_0112,user_0226,155.247.233.193,Android,Enugu,6.5247,7.5186
+device_0112,user_0319,108.80.220.185,iOS,Ibadan,7.3775,3.947
+device_0113,user_1863,179.58.161.46,Android,Enugu,6.5247,7.5186
+device_0113,user_0915,158.137.176.221,Windows,Benin City,6.3382,5.6258
+device_0114,user_1205,222.80.203.47,Windows,Benin City,6.3382,5.6258
+device_0114,user_1897,67.39.11.111,Windows,Abuja,9.0579,7.4951
+device_0115,user_0085,197.5.46.45,Windows,Kano,12.0022,8.5919
+device_0115,user_1490,180.78.69.52,Windows,Kano,12.0022,8.5919
+device_0116,user_0925,212.139.239.174,iOS,Enugu,6.5247,7.5186
+device_0116,user_0052,217.91.203.168,Windows,Enugu,6.5247,7.5186
+device_0117,user_0859,99.184.179.219,Windows,Kano,12.0022,8.5919
+device_0117,user_0866,101.180.170.192,Android,Port Harcourt,4.8156,7.0498
+device_0118,user_1258,197.50.67.135,Windows,Enugu,6.5247,7.5186
+device_0118,user_1982,73.212.116.152,Windows,Enugu,6.5247,7.5186
+device_0119,user_1802,175.53.126.96,Windows,Port Harcourt,4.8156,7.0498
+device_0119,user_1822,137.162.37.75,iOS,Kano,12.0022,8.5919
+device_0120,user_0432,157.46.54.109,iOS,Lagos,6.5244,3.3792
+device_0120,user_1519,162.149.5.40,Android,Kano,12.0022,8.5919
+device_0121,user_0998,143.218.212.121,Windows,Enugu,6.5247,7.5186
+device_0121,user_0099,177.8.193.167,iOS,Benin City,6.3382,5.6258
+device_0122,user_0989,195.36.210.98,iOS,Kaduna,10.5105,7.4165
+device_0122,user_0598,196.96.216.175,Windows,Ibadan,7.3775,3.947
+device_0123,user_0402,177.138.199.109,Windows,Kaduna,10.5105,7.4165
+device_0123,user_0395,44.204.106.64,Windows,Port Harcourt,4.8156,7.0498
+device_0124,user_1550,209.239.48.61,iOS,Abuja,9.0579,7.4951
+device_0124,user_0414,215.136.155.24,Android,Benin City,6.3382,5.6258
+device_0125,user_0938,134.0.108.188,Windows,Ibadan,7.3775,3.947
+device_0125,user_1636,223.72.102.18,Android,Kano,12.0022,8.5919
+device_0126,user_0676,219.116.125.232,Android,Ibadan,7.3775,3.947
+device_0126,user_0462,39.110.108.144,Android,Lagos,6.5244,3.3792
+device_0127,user_0540,26.123.155.218,iOS,Ibadan,7.3775,3.947
+device_0127,user_1649,198.133.254.137,iOS,Abuja,9.0579,7.4951
+device_0128,user_1642,190.7.95.80,Windows,Enugu,6.5247,7.5186
+device_0128,user_1945,220.148.215.72,Windows,Ibadan,7.3775,3.947
+device_0129,user_1387,212.211.249.127,iOS,Enugu,6.5247,7.5186
+device_0129,user_1153,188.87.22.78,Android,Enugu,6.5247,7.5186
+device_0130,user_0083,30.173.43.224,Windows,Port Harcourt,4.8156,7.0498
+device_0130,user_0270,146.247.152.213,Android,Lagos,6.5244,3.3792
+device_0131,user_0243,97.78.109.223,Android,Enugu,6.5247,7.5186
+device_0131,user_0387,35.96.8.192,Windows,Port Harcourt,4.8156,7.0498
+device_0132,user_0213,196.95.210.97,Android,Kaduna,10.5105,7.4165
+device_0132,user_0817,209.113.50.96,Android,Ibadan,7.3775,3.947
+device_0133,user_1189,82.128.20.200,Android,Kaduna,10.5105,7.4165
+device_0133,user_1814,6.251.156.23,Windows,Kaduna,10.5105,7.4165
+device_0134,user_0058,102.121.220.232,iOS,Benin City,6.3382,5.6258
+device_0134,user_1625,32.242.184.14,Windows,Enugu,6.5247,7.5186
+device_0135,user_0882,106.252.57.136,Android,Kaduna,10.5105,7.4165
+device_0135,user_0842,167.190.219.89,iOS,Kaduna,10.5105,7.4165
+device_0136,user_0923,105.45.209.251,Android,Kano,12.0022,8.5919
+device_0136,user_1527,158.105.15.63,Windows,Kano,12.0022,8.5919
+device_0137,user_1729,97.84.86.125,Windows,Kaduna,10.5105,7.4165
+device_0137,user_0122,80.95.210.87,iOS,Ibadan,7.3775,3.947
+device_0138,user_1671,139.135.137.27,Android,Kaduna,10.5105,7.4165
+device_0138,user_1436,116.11.254.3,Android,Kano,12.0022,8.5919
+device_0139,user_1162,200.148.250.34,iOS,Kano,12.0022,8.5919
+device_0139,user_1252,18.8.124.137,Windows,Benin City,6.3382,5.6258
+device_0140,user_1297,15.38.44.157,Android,Abuja,9.0579,7.4951
+device_0140,user_0438,205.177.204.219,Android,Port Harcourt,4.8156,7.0498
+device_0141,user_1021,106.235.130.71,Windows,Enugu,6.5247,7.5186
+device_0141,user_0561,205.122.42.194,Windows,Port Harcourt,4.8156,7.0498
+device_0142,user_1933,117.96.225.11,Android,Ibadan,7.3775,3.947
+device_0142,user_0117,142.124.148.123,iOS,Enugu,6.5247,7.5186
+device_0143,user_1737,212.22.52.223,Windows,Benin City,6.3382,5.6258
+device_0143,user_0904,179.179.191.219,iOS,Kaduna,10.5105,7.4165
+device_0144,user_1506,97.73.162.160,Android,Lagos,6.5244,3.3792
+device_0144,user_0394,194.239.79.16,iOS,Enugu,6.5247,7.5186
+device_0145,user_1726,216.138.116.16,Windows,Lagos,6.5244,3.3792
+device_0145,user_0875,192.118.154.195,iOS,Enugu,6.5247,7.5186
+device_0146,user_1483,212.41.247.77,iOS,Lagos,6.5244,3.3792
+device_0146,user_1858,5.151.115.45,iOS,Kano,12.0022,8.5919
+device_0147,user_1716,86.147.120.80,Windows,Enugu,6.5247,7.5186
+device_0147,user_0934,56.166.12.187,iOS,Ibadan,7.3775,3.947
+device_0148,user_1101,198.106.95.90,iOS,Ibadan,7.3775,3.947
+device_0148,user_0951,216.67.104.91,iOS,Enugu,6.5247,7.5186
+device_0149,user_1435,218.173.248.17,iOS,Lagos,6.5244,3.3792
+device_0149,user_0074,84.239.141.156,Windows,Benin City,6.3382,5.6258
+device_0150,user_0294,98.175.7.253,Windows,Enugu,6.5247,7.5186
+device_0150,user_1816,157.52.116.246,iOS,Port Harcourt,4.8156,7.0498
+device_0151,user_0020,187.134.222.190,Windows,Port Harcourt,4.8156,7.0498
+device_0151,user_1929,4.128.187.25,iOS,Lagos,6.5244,3.3792
+device_0152,user_1194,139.158.117.250,Android,Lagos,6.5244,3.3792
+device_0152,user_1038,153.146.203.253,Android,Enugu,6.5247,7.5186
+device_0153,user_1234,136.126.162.18,Android,Kaduna,10.5105,7.4165
+device_0153,user_0559,186.120.213.113,iOS,Lagos,6.5244,3.3792
+device_0154,user_1109,147.254.7.200,iOS,Enugu,6.5247,7.5186
+device_0154,user_1172,101.110.151.200,iOS,Ibadan,7.3775,3.947
+device_0155,user_1723,136.60.20.220,iOS,Benin City,6.3382,5.6258
+device_0155,user_0371,207.87.68.186,iOS,Enugu,6.5247,7.5186
+device_0156,user_1503,168.147.183.237,iOS,Enugu,6.5247,7.5186
+device_0156,user_0817,213.62.92.12,iOS,Abuja,9.0579,7.4951
+device_0157,user_1174,69.112.227.162,Windows,Lagos,6.5244,3.3792
+device_0157,user_1164,1.10.129.254,iOS,Lagos,6.5244,3.3792
+device_0158,user_1092,128.167.246.235,Windows,Ibadan,7.3775,3.947
+device_0158,user_1283,55.114.23.204,Windows,Abuja,9.0579,7.4951
+device_0159,user_0845,46.33.229.11,Android,Lagos,6.5244,3.3792
+device_0159,user_1991,172.77.91.136,Android,Ibadan,7.3775,3.947
+device_0160,user_0520,220.98.237.252,Windows,Lagos,6.5244,3.3792
+device_0160,user_1656,46.239.119.102,Android,Port Harcourt,4.8156,7.0498
+device_0161,user_0370,201.249.145.8,iOS,Port Harcourt,4.8156,7.0498
+device_0161,user_1442,89.192.171.196,Windows,Abuja,9.0579,7.4951
+device_0162,user_0100,157.241.43.37,iOS,Ibadan,7.3775,3.947
+device_0162,user_0660,14.4.100.17,iOS,Kano,12.0022,8.5919
+device_0163,user_1977,150.21.127.136,Windows,Port Harcourt,4.8156,7.0498
+device_0163,user_1681,138.194.211.201,Android,Abuja,9.0579,7.4951
+device_0164,user_1888,99.102.4.72,Android,Kano,12.0022,8.5919
+device_0164,user_0967,63.121.251.246,iOS,Lagos,6.5244,3.3792
+device_0165,user_0242,165.50.224.16,iOS,Enugu,6.5247,7.5186
+device_0165,user_0752,223.57.50.174,Android,Ibadan,7.3775,3.947
+device_0166,user_0511,190.62.216.206,Android,Ibadan,7.3775,3.947
+device_0166,user_0848,174.32.228.59,Windows,Kano,12.0022,8.5919
+device_0167,user_0554,187.200.94.170,Windows,Abuja,9.0579,7.4951
+device_0167,user_1118,94.245.90.131,iOS,Lagos,6.5244,3.3792
+device_0168,user_0225,201.248.249.246,Windows,Enugu,6.5247,7.5186
+device_0168,user_1541,223.91.59.38,Android,Benin City,6.3382,5.6258
+device_0169,user_0213,221.246.190.240,Android,Benin City,6.3382,5.6258
+device_0169,user_0717,223.24.88.202,iOS,Enugu,6.5247,7.5186
+device_0170,user_0066,211.144.172.252,iOS,Abuja,9.0579,7.4951
+device_0170,user_0395,151.225.173.82,Windows,Benin City,6.3382,5.6258
+device_0171,user_0611,54.57.74.117,Windows,Kaduna,10.5105,7.4165
+device_0171,user_1035,223.136.211.230,iOS,Port Harcourt,4.8156,7.0498
+device_0172,user_1260,216.44.140.118,Windows,Port Harcourt,4.8156,7.0498
+device_0172,user_1857,4.4.45.168,Windows,Kano,12.0022,8.5919
+device_0173,user_0769,131.144.193.132,iOS,Kaduna,10.5105,7.4165
+device_0173,user_1422,65.197.221.29,Windows,Enugu,6.5247,7.5186
+device_0174,user_0406,206.135.190.230,iOS,Kano,12.0022,8.5919
+device_0174,user_0924,210.229.49.21,Android,Ibadan,7.3775,3.947
+device_0175,user_1872,221.239.46.232,iOS,Kano,12.0022,8.5919
+device_0175,user_1503,60.108.7.17,iOS,Ibadan,7.3775,3.947
+device_0176,user_0646,190.133.51.115,iOS,Enugu,6.5247,7.5186
+device_0176,user_0221,194.70.41.9,iOS,Lagos,6.5244,3.3792
+device_0177,user_1179,197.77.149.128,Android,Benin City,6.3382,5.6258
+device_0177,user_0653,97.155.71.108,Android,Kaduna,10.5105,7.4165
+device_0178,user_0427,119.107.159.208,iOS,Benin City,6.3382,5.6258
+device_0178,user_1181,14.47.102.106,iOS,Benin City,6.3382,5.6258
+device_0179,user_0976,197.135.39.16,Windows,Kano,12.0022,8.5919
+device_0179,user_1439,178.48.223.242,Windows,Lagos,6.5244,3.3792
+device_0180,user_1005,147.189.144.76,Android,Ibadan,7.3775,3.947
+device_0180,user_1349,194.103.225.20,Windows,Ibadan,7.3775,3.947
+device_0181,user_0370,215.82.148.231,iOS,Enugu,6.5247,7.5186
+device_0181,user_1367,155.153.90.86,Windows,Ibadan,7.3775,3.947
+device_0182,user_1285,83.82.53.156,Windows,Kaduna,10.5105,7.4165
+device_0182,user_1306,60.28.103.89,iOS,Kaduna,10.5105,7.4165
+device_0183,user_0849,83.127.189.52,Android,Lagos,6.5244,3.3792
+device_0183,user_0855,196.231.166.81,Android,Kano,12.0022,8.5919
+device_0184,user_0228,103.90.99.248,Windows,Enugu,6.5247,7.5186
+device_0184,user_1911,207.0.125.201,iOS,Ibadan,7.3775,3.947
+device_0185,user_0279,218.216.69.169,iOS,Benin City,6.3382,5.6258
+device_0185,user_1893,217.252.56.19,iOS,Benin City,6.3382,5.6258
+device_0186,user_1313,14.83.59.15,iOS,Benin City,6.3382,5.6258
+device_0186,user_1703,223.150.18.147,iOS,Kaduna,10.5105,7.4165
+device_0187,user_1070,192.40.107.250,iOS,Kano,12.0022,8.5919
+device_0187,user_0974,151.131.153.29,Android,Ibadan,7.3775,3.947
+device_0188,user_1738,207.140.121.151,iOS,Ibadan,7.3775,3.947
+device_0188,user_1237,134.114.190.128,Windows,Abuja,9.0579,7.4951
+device_0189,user_0757,175.129.143.144,Android,Port Harcourt,4.8156,7.0498
+device_0189,user_1047,69.39.128.189,Windows,Ibadan,7.3775,3.947
+device_0190,user_0320,99.235.182.162,iOS,Kaduna,10.5105,7.4165
+device_0190,user_0273,86.41.10.221,Android,Kano,12.0022,8.5919
+device_0191,user_0555,199.210.223.109,iOS,Ibadan,7.3775,3.947
+device_0191,user_0843,106.89.181.16,iOS,Ibadan,7.3775,3.947
+device_0192,user_1336,156.85.42.121,iOS,Port Harcourt,4.8156,7.0498
+device_0192,user_1386,85.44.72.3,Windows,Lagos,6.5244,3.3792
+device_0193,user_0667,173.54.67.106,iOS,Port Harcourt,4.8156,7.0498
+device_0193,user_0999,26.141.94.96,Android,Lagos,6.5244,3.3792
+device_0194,user_0379,99.170.113.180,Windows,Kano,12.0022,8.5919
+device_0194,user_0710,151.151.245.151,Windows,Port Harcourt,4.8156,7.0498
+device_0195,user_1942,186.210.252.145,Android,Kaduna,10.5105,7.4165
+device_0195,user_1697,218.87.108.17,Windows,Lagos,6.5244,3.3792
+device_0196,user_1930,81.32.231.153,iOS,Kano,12.0022,8.5919
+device_0196,user_1493,201.86.23.30,iOS,Kaduna,10.5105,7.4165
+device_0197,user_0745,120.68.211.246,Android,Benin City,6.3382,5.6258
+device_0197,user_0674,180.47.33.218,iOS,Lagos,6.5244,3.3792
+device_0198,user_0115,66.195.224.235,Android,Kaduna,10.5105,7.4165
+device_0198,user_0604,15.19.199.234,iOS,Abuja,9.0579,7.4951
+device_0199,user_1065,176.71.57.36,Android,Kaduna,10.5105,7.4165
+device_0199,user_1819,138.41.125.240,Android,Lagos,6.5244,3.3792
+device_0200,user_0378,206.62.245.243,Windows,Port Harcourt,4.8156,7.0498
+device_0200,user_1745,42.117.14.229,Android,Kano,12.0022,8.5919
+device_0201,user_1229,117.82.81.65,Android,Ibadan,7.3775,3.947
+device_0201,user_0465,189.255.188.163,Windows,Enugu,6.5247,7.5186
+device_0202,user_1755,217.82.25.148,Windows,Ibadan,7.3775,3.947
+device_0202,user_0279,123.78.251.46,iOS,Enugu,6.5247,7.5186
+device_0203,user_1671,53.194.6.196,iOS,Kaduna,10.5105,7.4165
+device_0203,user_0617,60.238.153.3,iOS,Enugu,6.5247,7.5186
+device_0204,user_0117,209.185.206.198,Windows,Lagos,6.5244,3.3792
+device_0204,user_1260,73.250.84.111,Android,Abuja,9.0579,7.4951
+device_0205,user_0308,178.134.142.18,iOS,Ibadan,7.3775,3.947
+device_0205,user_1479,211.225.231.211,Android,Abuja,9.0579,7.4951
+device_0206,user_1923,94.67.105.68,Android,Ibadan,7.3775,3.947
+device_0206,user_1498,153.209.32.249,Android,Abuja,9.0579,7.4951
+device_0207,user_0099,162.179.238.203,iOS,Lagos,6.5244,3.3792
+device_0207,user_0260,218.221.213.132,Windows,Kaduna,10.5105,7.4165
+device_0208,user_0992,157.160.226.158,iOS,Kaduna,10.5105,7.4165
+device_0208,user_1328,71.55.73.58,Android,Lagos,6.5244,3.3792
+device_0209,user_1377,179.238.8.20,Windows,Kano,12.0022,8.5919
+device_0209,user_0285,209.23.207.243,Windows,Kano,12.0022,8.5919
+device_0210,user_0327,202.252.196.195,Android,Kaduna,10.5105,7.4165
+device_0210,user_1126,204.212.81.48,iOS,Ibadan,7.3775,3.947
+device_0211,user_0062,50.124.147.210,iOS,Ibadan,7.3775,3.947
+device_0211,user_0686,194.101.230.140,Windows,Abuja,9.0579,7.4951
+device_0212,user_1305,117.94.42.127,Windows,Ibadan,7.3775,3.947
+device_0212,user_1464,174.161.36.167,iOS,Port Harcourt,4.8156,7.0498
+device_0213,user_1316,219.221.119.122,Android,Port Harcourt,4.8156,7.0498
+device_0213,user_0737,202.184.21.215,Android,Lagos,6.5244,3.3792
+device_0214,user_1030,212.77.60.187,Windows,Kano,12.0022,8.5919
+device_0214,user_0638,213.135.41.49,iOS,Kano,12.0022,8.5919
+device_0215,user_0935,206.52.189.112,iOS,Abuja,9.0579,7.4951
+device_0215,user_1115,166.96.232.22,Windows,Kano,12.0022,8.5919
+device_0216,user_1958,53.37.65.123,iOS,Enugu,6.5247,7.5186
+device_0216,user_1213,191.133.13.206,iOS,Kaduna,10.5105,7.4165
+device_0217,user_1894,200.241.48.179,Windows,Abuja,9.0579,7.4951
+device_0217,user_0475,138.143.223.13,iOS,Lagos,6.5244,3.3792
+device_0218,user_1534,203.240.189.206,Windows,Benin City,6.3382,5.6258
+device_0218,user_1485,156.147.247.226,Android,Kano,12.0022,8.5919
+device_0219,user_0052,53.255.152.173,Android,Abuja,9.0579,7.4951
+device_0219,user_0753,39.252.221.60,Windows,Lagos,6.5244,3.3792
+device_0220,user_0485,118.137.191.188,Windows,Kano,12.0022,8.5919
+device_0220,user_1667,175.169.153.138,Android,Lagos,6.5244,3.3792
+device_0221,user_1513,210.51.16.121,Windows,Kaduna,10.5105,7.4165
+device_0221,user_1387,28.112.125.201,iOS,Kaduna,10.5105,7.4165
+device_0222,user_1135,167.167.122.230,Windows,Port Harcourt,4.8156,7.0498
+device_0222,user_0408,181.125.39.156,Windows,Enugu,6.5247,7.5186
+device_0223,user_1030,141.209.177.143,Android,Kaduna,10.5105,7.4165
+device_0223,user_1765,84.13.93.120,iOS,Kaduna,10.5105,7.4165
+device_0224,user_0667,5.197.83.219,iOS,Enugu,6.5247,7.5186
+device_0224,user_1220,196.225.10.190,Windows,Benin City,6.3382,5.6258
+device_0225,user_0834,222.122.210.19,Android,Abuja,9.0579,7.4951
+device_0225,user_0875,157.123.111.16,iOS,Benin City,6.3382,5.6258
+device_0226,user_1758,123.40.16.204,iOS,Kaduna,10.5105,7.4165
+device_0226,user_0366,158.54.72.173,Windows,Enugu,6.5247,7.5186
+device_0227,user_1001,190.48.225.133,iOS,Lagos,6.5244,3.3792
+device_0227,user_0249,103.23.102.16,iOS,Abuja,9.0579,7.4951
+device_0228,user_1939,218.232.169.162,iOS,Kano,12.0022,8.5919
+device_0228,user_1618,94.40.176.66,iOS,Abuja,9.0579,7.4951
+device_0229,user_1263,182.3.34.57,Windows,Lagos,6.5244,3.3792
+device_0229,user_0379,4.168.215.57,iOS,Kaduna,10.5105,7.4165
+device_0230,user_1930,221.208.47.93,Android,Lagos,6.5244,3.3792
+device_0230,user_0871,49.191.91.176,Windows,Benin City,6.3382,5.6258
+device_0231,user_0834,169.29.19.166,Windows,Kaduna,10.5105,7.4165
+device_0231,user_1494,129.87.223.177,Android,Kaduna,10.5105,7.4165
+device_0232,user_0774,199.227.200.251,iOS,Ibadan,7.3775,3.947
+device_0232,user_0918,215.193.81.44,iOS,Port Harcourt,4.8156,7.0498
+device_0233,user_1724,207.178.220.231,Windows,Kaduna,10.5105,7.4165
+device_0233,user_0454,201.166.207.171,Android,Kaduna,10.5105,7.4165
+device_0234,user_0365,132.245.76.181,Windows,Lagos,6.5244,3.3792
+device_0234,user_1313,27.213.93.248,Windows,Ibadan,7.3775,3.947
+device_0235,user_1897,114.234.172.37,iOS,Port Harcourt,4.8156,7.0498
+device_0235,user_0402,8.47.37.74,Windows,Lagos,6.5244,3.3792
+device_0236,user_0057,190.184.35.182,Android,Enugu,6.5247,7.5186
+device_0236,user_0520,170.59.79.212,Android,Ibadan,7.3775,3.947
+device_0237,user_1327,74.45.161.128,Android,Kaduna,10.5105,7.4165
+device_0237,user_1138,36.104.181.185,iOS,Port Harcourt,4.8156,7.0498
+device_0238,user_0209,198.217.76.115,Windows,Kano,12.0022,8.5919
+device_0238,user_1064,169.213.40.21,iOS,Kano,12.0022,8.5919
+device_0239,user_0815,146.101.25.17,iOS,Kaduna,10.5105,7.4165
+device_0239,user_0172,77.203.133.239,iOS,Ibadan,7.3775,3.947
+device_0240,user_0233,38.120.80.122,iOS,Port Harcourt,4.8156,7.0498
+device_0240,user_0792,33.113.205.92,Windows,Ibadan,7.3775,3.947
+device_0241,user_1907,96.10.90.12,Android,Port Harcourt,4.8156,7.0498
+device_0241,user_1613,129.163.207.141,iOS,Kano,12.0022,8.5919
+device_0242,user_1643,218.22.48.114,Windows,Benin City,6.3382,5.6258
+device_0242,user_0792,175.54.68.139,Android,Kano,12.0022,8.5919
+device_0243,user_1426,156.144.239.186,Windows,Kano,12.0022,8.5919
+device_0243,user_1062,128.164.236.159,Windows,Kano,12.0022,8.5919
+device_0244,user_0118,192.30.78.61,Android,Kaduna,10.5105,7.4165
+device_0244,user_0334,143.183.64.84,Windows,Kaduna,10.5105,7.4165
+device_0245,user_1359,103.143.102.126,iOS,Kaduna,10.5105,7.4165
+device_0245,user_1562,113.220.33.67,Windows,Benin City,6.3382,5.6258
+device_0246,user_1639,149.6.142.234,iOS,Enugu,6.5247,7.5186
+device_0246,user_1097,204.53.59.139,Android,Benin City,6.3382,5.6258
+device_0247,user_1214,222.69.68.2,Windows,Ibadan,7.3775,3.947
+device_0247,user_0323,69.115.141.179,Android,Enugu,6.5247,7.5186
+device_0248,user_1010,158.227.152.8,Android,Enugu,6.5247,7.5186
+device_0248,user_1170,26.50.56.79,Windows,Benin City,6.3382,5.6258
+device_0249,user_1790,32.130.188.250,Windows,Kaduna,10.5105,7.4165
+device_0249,user_0283,14.190.38.144,iOS,Enugu,6.5247,7.5186
+device_0250,user_0212,198.81.77.243,iOS,Port Harcourt,4.8156,7.0498
+device_0250,user_1658,219.130.52.192,Android,Lagos,6.5244,3.3792
+device_0251,user_1741,124.247.210.153,Android,Benin City,6.3382,5.6258
+device_0251,user_0928,37.178.88.148,Android,Kaduna,10.5105,7.4165
+device_0252,user_0751,197.170.92.194,Android,Kaduna,10.5105,7.4165
+device_0252,user_1417,209.238.174.169,iOS,Port Harcourt,4.8156,7.0498
+device_0253,user_0338,212.28.109.206,Android,Port Harcourt,4.8156,7.0498
+device_0253,user_1821,1.228.51.67,iOS,Kaduna,10.5105,7.4165
+device_0254,user_1045,35.25.200.215,Windows,Benin City,6.3382,5.6258
+device_0254,user_1794,114.186.21.38,Windows,Enugu,6.5247,7.5186
+device_0255,user_1892,220.33.227.102,iOS,Abuja,9.0579,7.4951
+device_0255,user_0104,147.6.208.122,iOS,Enugu,6.5247,7.5186
+device_0256,user_1489,206.248.159.116,Windows,Kaduna,10.5105,7.4165
+device_0256,user_1482,110.27.27.50,Windows,Lagos,6.5244,3.3792
+device_0257,user_1455,68.3.39.179,Android,Abuja,9.0579,7.4951
+device_0257,user_0769,222.76.139.240,Android,Kano,12.0022,8.5919
+device_0258,user_0715,215.53.201.31,iOS,Abuja,9.0579,7.4951
+device_0258,user_1845,129.247.222.152,Windows,Abuja,9.0579,7.4951
+device_0259,user_1797,102.143.103.87,iOS,Abuja,9.0579,7.4951
+device_0259,user_1642,164.243.233.72,Windows,Port Harcourt,4.8156,7.0498
+device_0260,user_0762,167.94.114.165,Android,Kano,12.0022,8.5919
+device_0260,user_1959,196.115.59.9,iOS,Lagos,6.5244,3.3792
+device_0261,user_1244,189.4.227.191,iOS,Lagos,6.5244,3.3792
+device_0261,user_0378,152.246.218.40,iOS,Benin City,6.3382,5.6258
+device_0262,user_1245,180.39.7.50,Android,Enugu,6.5247,7.5186
+device_0262,user_1281,222.246.201.5,Windows,Ibadan,7.3775,3.947
+device_0263,user_0712,99.78.250.249,Windows,Enugu,6.5247,7.5186
+device_0263,user_1390,223.132.231.194,Android,Port Harcourt,4.8156,7.0498
+device_0264,user_1793,19.35.120.42,Android,Port Harcourt,4.8156,7.0498
+device_0264,user_1372,49.117.75.23,Windows,Enugu,6.5247,7.5186
+device_0265,user_0224,153.157.160.248,iOS,Ibadan,7.3775,3.947
+device_0265,user_1737,189.139.240.130,Android,Port Harcourt,4.8156,7.0498
+device_0266,user_0737,61.34.182.254,Windows,Kaduna,10.5105,7.4165
+device_0266,user_0235,161.166.161.74,iOS,Kano,12.0022,8.5919
+device_0267,user_0182,129.132.28.166,Windows,Kano,12.0022,8.5919
+device_0267,user_0711,109.31.133.10,iOS,Lagos,6.5244,3.3792
+device_0268,user_1892,139.183.21.41,Windows,Kano,12.0022,8.5919
+device_0268,user_1781,129.97.24.88,Android,Port Harcourt,4.8156,7.0498
+device_0269,user_0443,200.159.65.30,iOS,Kaduna,10.5105,7.4165
+device_0269,user_1888,221.203.31.76,Windows,Kano,12.0022,8.5919
+device_0270,user_0622,153.13.131.179,Windows,Enugu,6.5247,7.5186
+device_0270,user_1029,51.90.216.152,iOS,Kano,12.0022,8.5919
+device_0271,user_1259,187.148.80.253,Android,Kano,12.0022,8.5919
+device_0271,user_1150,126.13.202.167,iOS,Enugu,6.5247,7.5186
+device_0272,user_1127,167.170.195.6,Android,Abuja,9.0579,7.4951
+device_0272,user_0748,108.101.102.11,Windows,Enugu,6.5247,7.5186
+device_0273,user_1938,133.51.46.163,Windows,Benin City,6.3382,5.6258
+device_0273,user_1503,150.86.230.74,Windows,Kano,12.0022,8.5919
+device_0274,user_0154,188.149.154.63,Android,Kano,12.0022,8.5919
+device_0274,user_0256,145.13.91.135,iOS,Enugu,6.5247,7.5186
+device_0275,user_0234,208.208.10.156,Windows,Lagos,6.5244,3.3792
+device_0275,user_0499,6.73.148.188,Windows,Lagos,6.5244,3.3792
+device_0276,user_0288,190.166.1.224,iOS,Kaduna,10.5105,7.4165
+device_0276,user_0509,139.197.62.40,Windows,Ibadan,7.3775,3.947
+device_0277,user_1575,195.146.132.148,Android,Benin City,6.3382,5.6258
+device_0277,user_1823,50.220.205.49,Windows,Ibadan,7.3775,3.947
+device_0278,user_0708,20.70.187.147,Windows,Kano,12.0022,8.5919
+device_0278,user_0784,138.68.3.115,Windows,Port Harcourt,4.8156,7.0498
+device_0279,user_0893,183.135.68.49,Windows,Abuja,9.0579,7.4951
+device_0279,user_0775,157.64.175.63,iOS,Lagos,6.5244,3.3792
+device_0280,user_1592,184.85.67.116,Android,Kaduna,10.5105,7.4165
+device_0280,user_0297,111.125.26.205,Windows,Benin City,6.3382,5.6258
+device_0281,user_1633,141.250.255.209,Android,Port Harcourt,4.8156,7.0498
+device_0281,user_0136,221.63.113.148,iOS,Kano,12.0022,8.5919
+device_0282,user_0375,78.243.189.119,Android,Enugu,6.5247,7.5186
+device_0282,user_0086,212.104.27.6,Android,Ibadan,7.3775,3.947
+device_0283,user_1442,66.199.90.202,Windows,Benin City,6.3382,5.6258
+device_0283,user_1777,163.170.7.156,Android,Kano,12.0022,8.5919
+device_0284,user_1222,182.199.135.116,iOS,Kano,12.0022,8.5919
+device_0284,user_1486,19.18.208.208,Windows,Kano,12.0022,8.5919
+device_0285,user_0436,175.108.134.27,Android,Benin City,6.3382,5.6258
+device_0285,user_1333,201.8.234.196,Android,Kaduna,10.5105,7.4165
+device_0286,user_1619,181.130.156.72,Android,Port Harcourt,4.8156,7.0498
+device_0286,user_1777,200.194.228.136,Windows,Enugu,6.5247,7.5186
+device_0287,user_1304,26.35.181.207,Android,Benin City,6.3382,5.6258
+device_0287,user_1346,17.241.51.68,Android,Enugu,6.5247,7.5186
+device_0288,user_0763,198.190.19.35,Windows,Kano,12.0022,8.5919
+device_0288,user_0701,164.62.186.189,iOS,Abuja,9.0579,7.4951
+device_0289,user_1974,96.201.131.12,Windows,Benin City,6.3382,5.6258
+device_0289,user_0941,155.155.72.103,Windows,Kano,12.0022,8.5919
+device_0290,user_0151,68.235.242.102,Windows,Enugu,6.5247,7.5186
+device_0290,user_1325,16.158.86.149,Android,Benin City,6.3382,5.6258
+device_0291,user_1301,119.158.234.178,iOS,Ibadan,7.3775,3.947
+device_0291,user_1674,189.237.112.83,Windows,Lagos,6.5244,3.3792
+device_0292,user_1711,21.210.171.111,Windows,Benin City,6.3382,5.6258
+device_0292,user_1031,75.113.239.32,Windows,Ibadan,7.3775,3.947
+device_0293,user_0806,214.69.43.101,Windows,Abuja,9.0579,7.4951
+device_0293,user_0234,212.98.55.248,Windows,Kaduna,10.5105,7.4165
+device_0294,user_0674,216.5.208.30,Windows,Kano,12.0022,8.5919
+device_0294,user_0560,73.158.58.159,Android,Enugu,6.5247,7.5186
+device_0295,user_1325,1.9.52.209,Android,Port Harcourt,4.8156,7.0498
+device_0295,user_0037,180.32.194.13,iOS,Lagos,6.5244,3.3792
+device_0296,user_1159,161.118.73.204,Android,Kaduna,10.5105,7.4165
+device_0296,user_0821,14.123.137.113,Android,Abuja,9.0579,7.4951
+device_0297,user_0420,129.211.110.121,iOS,Port Harcourt,4.8156,7.0498
+device_0297,user_1242,16.132.74.141,iOS,Kaduna,10.5105,7.4165
+device_0298,user_0347,220.15.49.101,Windows,Enugu,6.5247,7.5186
+device_0298,user_1831,84.191.7.152,iOS,Port Harcourt,4.8156,7.0498
+device_0299,user_1569,85.130.140.86,iOS,Abuja,9.0579,7.4951
+device_0299,user_1887,203.111.94.34,iOS,Enugu,6.5247,7.5186
+device_0300,user_1102,168.46.63.119,Windows,Lagos,6.5244,3.3792
+device_0300,user_0747,49.12.111.82,Android,Benin City,6.3382,5.6258
+device_0301,user_1918,56.251.106.82,iOS,Kaduna,10.5105,7.4165
+device_0301,user_0272,214.98.44.121,iOS,Ibadan,7.3775,3.947
+device_0302,user_1184,217.181.220.52,Windows,Abuja,9.0579,7.4951
+device_0302,user_1710,14.173.228.16,Windows,Benin City,6.3382,5.6258
+device_0303,user_1901,204.252.168.120,Android,Benin City,6.3382,5.6258
+device_0303,user_0307,204.242.157.238,iOS,Enugu,6.5247,7.5186
+device_0304,user_1397,211.244.189.199,Android,Ibadan,7.3775,3.947
+device_0304,user_0975,199.138.148.164,Android,Kaduna,10.5105,7.4165
+device_0305,user_0732,91.219.215.67,Windows,Ibadan,7.3775,3.947
+device_0305,user_1032,220.185.24.241,Android,Lagos,6.5244,3.3792
+device_0306,user_1824,213.156.222.111,Android,Benin City,6.3382,5.6258
+device_0306,user_0443,8.240.240.168,Windows,Port Harcourt,4.8156,7.0498
+device_0307,user_1136,192.170.28.46,Android,Ibadan,7.3775,3.947
+device_0307,user_1228,110.232.51.135,Windows,Ibadan,7.3775,3.947
+device_0308,user_0404,119.99.201.54,Android,Ibadan,7.3775,3.947
+device_0308,user_1721,218.156.135.235,Android,Benin City,6.3382,5.6258
+device_0309,user_0852,161.170.102.17,iOS,Lagos,6.5244,3.3792
+device_0309,user_1220,170.221.111.15,Android,Port Harcourt,4.8156,7.0498
+device_0310,user_0777,144.236.41.249,Android,Kano,12.0022,8.5919
+device_0310,user_1797,48.240.15.198,Windows,Abuja,9.0579,7.4951
+device_0311,user_1783,179.171.220.39,Android,Lagos,6.5244,3.3792
+device_0311,user_0114,15.198.238.65,iOS,Lagos,6.5244,3.3792
+device_0312,user_1144,160.55.237.34,Windows,Ibadan,7.3775,3.947
+device_0312,user_1676,170.55.24.140,Android,Benin City,6.3382,5.6258
+device_0313,user_0064,140.200.10.249,iOS,Port Harcourt,4.8156,7.0498
+device_0313,user_1299,167.90.87.203,Android,Lagos,6.5244,3.3792
+device_0314,user_0824,72.181.102.205,Windows,Enugu,6.5247,7.5186
+device_0314,user_0238,196.246.4.41,Windows,Abuja,9.0579,7.4951
+device_0315,user_0301,160.193.176.123,iOS,Abuja,9.0579,7.4951
+device_0315,user_1415,142.73.74.195,iOS,Kaduna,10.5105,7.4165
+device_0316,user_1545,54.27.31.251,iOS,Abuja,9.0579,7.4951
+device_0316,user_0968,147.203.84.32,Windows,Ibadan,7.3775,3.947
+device_0317,user_0368,215.195.193.89,Windows,Lagos,6.5244,3.3792
+device_0317,user_0232,206.61.75.15,iOS,Kano,12.0022,8.5919
+device_0318,user_0194,195.205.63.50,Android,Lagos,6.5244,3.3792
+device_0318,user_0906,173.143.79.91,iOS,Kaduna,10.5105,7.4165
+device_0319,user_1035,202.73.192.237,Windows,Enugu,6.5247,7.5186
+device_0319,user_1929,213.67.60.197,iOS,Abuja,9.0579,7.4951
+device_0320,user_0920,211.214.96.250,Android,Kaduna,10.5105,7.4165
+device_0320,user_0688,214.17.158.203,iOS,Abuja,9.0579,7.4951
+device_0321,user_0176,35.165.144.182,Android,Port Harcourt,4.8156,7.0498
+device_0321,user_0216,179.98.21.200,iOS,Port Harcourt,4.8156,7.0498
+device_0322,user_1034,204.17.103.24,iOS,Benin City,6.3382,5.6258
+device_0322,user_1469,201.202.178.253,iOS,Kano,12.0022,8.5919
+device_0323,user_0629,40.120.235.143,Android,Enugu,6.5247,7.5186
+device_0323,user_0163,69.57.100.106,Windows,Abuja,9.0579,7.4951
+device_0324,user_1574,19.25.48.12,iOS,Ibadan,7.3775,3.947
+device_0324,user_0052,32.231.142.42,Android,Kaduna,10.5105,7.4165
+device_0325,user_0217,151.142.184.250,iOS,Enugu,6.5247,7.5186
+device_0325,user_1741,179.98.108.177,iOS,Kaduna,10.5105,7.4165
+device_0326,user_0998,200.42.81.230,Windows,Enugu,6.5247,7.5186
+device_0326,user_0823,179.127.34.94,iOS,Abuja,9.0579,7.4951
+device_0327,user_1383,75.92.81.151,iOS,Enugu,6.5247,7.5186
+device_0327,user_0384,116.22.109.98,iOS,Kano,12.0022,8.5919
+device_0328,user_0055,118.207.233.167,Windows,Port Harcourt,4.8156,7.0498
+device_0328,user_0117,136.29.57.77,Android,Kaduna,10.5105,7.4165
+device_0329,user_0899,222.34.33.226,Android,Abuja,9.0579,7.4951
+device_0329,user_1276,28.189.60.32,iOS,Abuja,9.0579,7.4951
+device_0330,user_0797,68.203.54.14,Windows,Abuja,9.0579,7.4951
+device_0330,user_0779,86.105.32.243,Android,Benin City,6.3382,5.6258
+device_0331,user_1015,195.167.200.44,Windows,Lagos,6.5244,3.3792
+device_0331,user_0802,213.89.50.162,Windows,Benin City,6.3382,5.6258
+device_0332,user_0844,110.95.115.116,iOS,Abuja,9.0579,7.4951
+device_0332,user_1203,13.121.67.187,Windows,Benin City,6.3382,5.6258
+device_0333,user_1438,138.27.115.50,Windows,Enugu,6.5247,7.5186
+device_0333,user_1893,188.72.140.210,iOS,Lagos,6.5244,3.3792
+device_0334,user_1258,112.235.152.129,iOS,Kano,12.0022,8.5919
+device_0334,user_0854,147.177.110.95,Windows,Abuja,9.0579,7.4951
+device_0335,user_0707,156.40.28.0,Android,Ibadan,7.3775,3.947
+device_0335,user_1843,92.70.90.92,Android,Kaduna,10.5105,7.4165
+device_0336,user_1103,54.132.239.70,iOS,Abuja,9.0579,7.4951
+device_0336,user_1670,144.187.185.145,Android,Benin City,6.3382,5.6258
+device_0337,user_0021,158.91.244.244,Windows,Kano,12.0022,8.5919
+device_0337,user_1500,12.182.121.183,iOS,Ibadan,7.3775,3.947
+device_0338,user_0842,28.156.49.188,Windows,Lagos,6.5244,3.3792
+device_0338,user_1463,163.126.55.226,Android,Kano,12.0022,8.5919
+device_0339,user_1760,202.79.30.64,iOS,Port Harcourt,4.8156,7.0498
+device_0339,user_1593,74.141.166.212,iOS,Kano,12.0022,8.5919
+device_0340,user_1116,110.238.185.164,Android,Benin City,6.3382,5.6258
+device_0340,user_0191,202.149.187.169,Android,Port Harcourt,4.8156,7.0498
+device_0341,user_1018,137.102.98.1,Android,Enugu,6.5247,7.5186
+device_0341,user_1126,208.40.187.215,Windows,Port Harcourt,4.8156,7.0498
+device_0342,user_0395,189.4.171.122,Android,Lagos,6.5244,3.3792
+device_0342,user_1030,208.21.177.169,iOS,Ibadan,7.3775,3.947
+device_0343,user_0639,101.109.14.241,iOS,Enugu,6.5247,7.5186
+device_0343,user_1018,197.75.6.128,Android,Benin City,6.3382,5.6258
+device_0344,user_0566,136.101.15.97,iOS,Benin City,6.3382,5.6258
+device_0344,user_0230,208.35.56.190,Windows,Benin City,6.3382,5.6258
+device_0345,user_0873,170.212.180.113,Android,Abuja,9.0579,7.4951
+device_0345,user_0573,180.176.154.233,Android,Port Harcourt,4.8156,7.0498
+device_0346,user_0239,109.190.128.117,Windows,Lagos,6.5244,3.3792
+device_0346,user_0089,132.166.32.236,iOS,Abuja,9.0579,7.4951
+device_0347,user_0231,213.189.113.209,Windows,Kaduna,10.5105,7.4165
+device_0347,user_0456,148.133.28.233,iOS,Enugu,6.5247,7.5186
+device_0348,user_0232,217.87.137.190,iOS,Kaduna,10.5105,7.4165
+device_0348,user_0353,207.150.245.88,Android,Kano,12.0022,8.5919
+device_0349,user_1004,206.252.36.35,iOS,Abuja,9.0579,7.4951
+device_0349,user_1356,213.16.245.10,Android,Enugu,6.5247,7.5186
+device_0350,user_0438,182.106.89.92,Windows,Kano,12.0022,8.5919
+device_0350,user_1398,209.235.140.231,Windows,Kaduna,10.5105,7.4165
+device_0351,user_1315,56.119.20.150,Android,Kano,12.0022,8.5919
+device_0351,user_0344,104.62.73.142,iOS,Ibadan,7.3775,3.947
+device_0352,user_0663,141.126.8.182,Android,Lagos,6.5244,3.3792
+device_0352,user_1451,95.13.202.180,iOS,Ibadan,7.3775,3.947
+device_0353,user_0656,214.192.107.168,Android,Ibadan,7.3775,3.947
+device_0353,user_0129,183.58.136.35,iOS,Kano,12.0022,8.5919
+device_0354,user_0140,178.14.22.223,Android,Benin City,6.3382,5.6258
+device_0354,user_0414,24.130.131.146,iOS,Lagos,6.5244,3.3792
+device_0355,user_1116,164.128.237.122,Android,Enugu,6.5247,7.5186
+device_0355,user_0625,223.49.26.161,iOS,Port Harcourt,4.8156,7.0498
+device_0356,user_0283,4.102.101.220,Windows,Ibadan,7.3775,3.947
+device_0356,user_1979,152.64.57.118,Android,Benin City,6.3382,5.6258
+device_0357,user_1946,181.215.88.134,Windows,Enugu,6.5247,7.5186
+device_0357,user_1678,6.47.214.196,iOS,Lagos,6.5244,3.3792
+device_0358,user_0222,205.10.109.70,iOS,Lagos,6.5244,3.3792
+device_0358,user_0743,166.78.201.75,iOS,Abuja,9.0579,7.4951
+device_0359,user_0462,93.63.159.41,Windows,Enugu,6.5247,7.5186
+device_0359,user_1568,35.149.55.155,Windows,Enugu,6.5247,7.5186
+device_0360,user_1299,168.152.211.132,iOS,Enugu,6.5247,7.5186
+device_0360,user_1705,59.118.195.147,iOS,Abuja,9.0579,7.4951
+device_0361,user_1163,193.118.221.138,iOS,Lagos,6.5244,3.3792
+device_0361,user_0356,197.96.139.48,Windows,Port Harcourt,4.8156,7.0498
+device_0362,user_1736,41.17.122.154,Windows,Kaduna,10.5105,7.4165
+device_0362,user_1046,159.107.205.21,Android,Benin City,6.3382,5.6258
+device_0363,user_1991,200.79.77.107,Android,Enugu,6.5247,7.5186
+device_0363,user_1759,133.6.236.230,iOS,Ibadan,7.3775,3.947
+device_0364,user_1903,110.84.205.138,Windows,Enugu,6.5247,7.5186
+device_0364,user_1293,11.225.83.150,iOS,Abuja,9.0579,7.4951
+device_0365,user_0858,140.242.129.68,Windows,Kano,12.0022,8.5919
+device_0365,user_0664,213.25.30.12,Android,Benin City,6.3382,5.6258
+device_0366,user_1356,202.188.122.90,Android,Benin City,6.3382,5.6258
+device_0366,user_1014,221.164.232.199,Windows,Abuja,9.0579,7.4951
+device_0367,user_0084,223.3.212.19,Windows,Abuja,9.0579,7.4951
+device_0367,user_0620,95.72.117.211,iOS,Ibadan,7.3775,3.947
+device_0368,user_1054,160.56.184.110,Windows,Benin City,6.3382,5.6258
+device_0368,user_1764,219.107.247.153,Android,Port Harcourt,4.8156,7.0498
+device_0369,user_0239,17.182.113.120,Android,Abuja,9.0579,7.4951
+device_0369,user_1913,198.32.19.210,Android,Kano,12.0022,8.5919
+device_0370,user_0362,62.211.81.24,Windows,Port Harcourt,4.8156,7.0498
+device_0370,user_0821,194.192.31.84,Windows,Port Harcourt,4.8156,7.0498
+device_0371,user_1412,33.79.83.22,Android,Abuja,9.0579,7.4951
+device_0371,user_1676,27.14.39.142,iOS,Kaduna,10.5105,7.4165
+device_0372,user_0667,89.108.59.90,Windows,Kaduna,10.5105,7.4165
+device_0372,user_1322,190.246.140.91,Windows,Benin City,6.3382,5.6258
+device_0373,user_1880,101.104.195.0,Android,Benin City,6.3382,5.6258
+device_0373,user_1394,145.125.167.202,Android,Kaduna,10.5105,7.4165
+device_0374,user_0098,213.54.178.250,iOS,Kaduna,10.5105,7.4165
+device_0374,user_0046,162.229.166.228,iOS,Kano,12.0022,8.5919
+device_0375,user_0838,205.167.78.194,iOS,Lagos,6.5244,3.3792
+device_0375,user_0421,195.228.116.237,iOS,Abuja,9.0579,7.4951
+device_0376,user_1503,173.204.8.110,iOS,Kaduna,10.5105,7.4165
+device_0376,user_1602,223.22.48.142,Android,Lagos,6.5244,3.3792
+device_0377,user_0061,199.94.62.132,iOS,Benin City,6.3382,5.6258
+device_0377,user_1132,210.239.50.182,Windows,Abuja,9.0579,7.4951
+device_0378,user_1702,211.146.169.227,Windows,Abuja,9.0579,7.4951
+device_0378,user_1572,33.126.233.250,iOS,Enugu,6.5247,7.5186
+device_0379,user_1142,41.185.214.63,iOS,Lagos,6.5244,3.3792
+device_0379,user_1009,193.156.161.211,iOS,Ibadan,7.3775,3.947
+device_0380,user_0597,130.57.185.45,Windows,Kaduna,10.5105,7.4165
+device_0380,user_1405,215.6.157.233,Android,Port Harcourt,4.8156,7.0498
+device_0381,user_0391,136.138.195.24,Android,Kaduna,10.5105,7.4165
+device_0381,user_0976,78.18.242.221,Windows,Benin City,6.3382,5.6258
+device_0382,user_1075,71.178.219.159,Windows,Abuja,9.0579,7.4951
+device_0382,user_0602,16.170.253.87,Android,Port Harcourt,4.8156,7.0498
+device_0383,user_1312,216.157.128.235,Windows,Ibadan,7.3775,3.947
+device_0383,user_0336,222.67.100.28,iOS,Kaduna,10.5105,7.4165
+device_0384,user_0809,190.110.170.138,iOS,Port Harcourt,4.8156,7.0498
+device_0384,user_1227,128.233.251.227,iOS,Benin City,6.3382,5.6258
+device_0385,user_1903,223.76.8.159,iOS,Enugu,6.5247,7.5186
+device_0385,user_1261,205.165.173.76,Windows,Benin City,6.3382,5.6258
+device_0386,user_1405,219.53.106.46,Windows,Lagos,6.5244,3.3792
+device_0386,user_1690,208.36.40.144,Android,Benin City,6.3382,5.6258
+device_0387,user_0751,196.103.8.32,Android,Benin City,6.3382,5.6258
+device_0387,user_1159,199.84.39.226,iOS,Enugu,6.5247,7.5186
+device_0388,user_1430,152.57.59.34,Windows,Kano,12.0022,8.5919
+device_0388,user_1531,219.82.70.121,iOS,Port Harcourt,4.8156,7.0498
+device_0389,user_1385,124.203.235.73,Windows,Abuja,9.0579,7.4951
+device_0389,user_1404,137.253.211.51,iOS,Port Harcourt,4.8156,7.0498
+device_0390,user_0880,137.86.218.77,Windows,Kano,12.0022,8.5919
+device_0390,user_1599,112.57.156.6,Android,Enugu,6.5247,7.5186
+device_0391,user_0634,176.201.224.254,iOS,Abuja,9.0579,7.4951
+device_0391,user_0253,126.37.238.147,Windows,Enugu,6.5247,7.5186
+device_0392,user_1500,152.40.54.32,Android,Benin City,6.3382,5.6258
+device_0392,user_1137,147.33.230.211,Windows,Abuja,9.0579,7.4951
+device_0393,user_0019,196.117.148.204,Windows,Enugu,6.5247,7.5186
+device_0393,user_0527,20.245.252.168,Android,Benin City,6.3382,5.6258
+device_0394,user_1168,99.227.173.32,iOS,Benin City,6.3382,5.6258
+device_0394,user_1231,195.15.192.48,Android,Port Harcourt,4.8156,7.0498
+device_0395,user_1554,202.75.17.237,iOS,Benin City,6.3382,5.6258
+device_0395,user_0375,194.123.198.173,Android,Ibadan,7.3775,3.947
+device_0396,user_1527,22.183.215.138,Android,Port Harcourt,4.8156,7.0498
+device_0396,user_1927,39.175.157.3,iOS,Abuja,9.0579,7.4951
+device_0397,user_0165,210.84.104.214,Windows,Abuja,9.0579,7.4951
+device_0397,user_1573,86.237.158.209,Windows,Lagos,6.5244,3.3792
+device_0398,user_1204,154.98.72.231,Windows,Benin City,6.3382,5.6258
+device_0398,user_0860,43.235.64.14,Windows,Port Harcourt,4.8156,7.0498
+device_0399,user_0616,4.62.154.172,Android,Enugu,6.5247,7.5186
+device_0399,user_0611,102.193.143.65,Android,Port Harcourt,4.8156,7.0498
+device_0400,user_1625,220.177.68.228,Windows,Port Harcourt,4.8156,7.0498
+device_0400,user_1950,33.244.49.176,Android,Kaduna,10.5105,7.4165
+device_0401,user_1835,116.17.90.180,iOS,Enugu,6.5247,7.5186
+device_0401,user_1467,202.178.248.186,iOS,Ibadan,7.3775,3.947
+device_0402,user_1355,213.19.20.196,Windows,Kano,12.0022,8.5919
+device_0402,user_0502,214.171.189.57,Android,Kaduna,10.5105,7.4165
+device_0403,user_0912,210.146.75.216,iOS,Ibadan,7.3775,3.947
+device_0403,user_0078,91.84.53.219,Android,Kaduna,10.5105,7.4165
+device_0404,user_0584,133.10.227.8,Windows,Benin City,6.3382,5.6258
+device_0404,user_1958,154.92.229.75,iOS,Kaduna,10.5105,7.4165
+device_0405,user_1961,193.35.154.70,iOS,Kano,12.0022,8.5919
+device_0405,user_0687,53.1.100.120,Android,Enugu,6.5247,7.5186
+device_0406,user_0395,194.159.172.230,Windows,Ibadan,7.3775,3.947
+device_0406,user_1631,59.76.194.224,iOS,Port Harcourt,4.8156,7.0498
+device_0407,user_1880,194.110.161.201,Windows,Lagos,6.5244,3.3792
+device_0407,user_1126,197.212.190.135,iOS,Kaduna,10.5105,7.4165
+device_0408,user_0401,209.215.3.134,Windows,Abuja,9.0579,7.4951
+device_0408,user_0974,223.107.170.102,iOS,Abuja,9.0579,7.4951
+device_0409,user_0223,194.83.219.79,Android,Abuja,9.0579,7.4951
+device_0409,user_0517,194.136.4.199,iOS,Kano,12.0022,8.5919
+device_0410,user_0633,146.188.63.56,iOS,Port Harcourt,4.8156,7.0498
+device_0410,user_0235,171.36.63.116,Android,Abuja,9.0579,7.4951
+device_0411,user_1450,134.36.77.60,iOS,Kaduna,10.5105,7.4165
+device_0411,user_0115,90.63.222.128,iOS,Lagos,6.5244,3.3792
+device_0412,user_1186,196.75.17.199,iOS,Lagos,6.5244,3.3792
+device_0412,user_0225,193.220.239.226,Android,Benin City,6.3382,5.6258
+device_0413,user_0229,214.232.246.178,Android,Enugu,6.5247,7.5186
+device_0413,user_0181,219.0.247.36,Android,Benin City,6.3382,5.6258
+device_0414,user_1272,176.18.222.72,iOS,Lagos,6.5244,3.3792
+device_0414,user_1341,180.16.253.152,Windows,Abuja,9.0579,7.4951
+device_0415,user_1988,72.60.123.232,Android,Benin City,6.3382,5.6258
+device_0415,user_0209,75.153.234.106,Android,Port Harcourt,4.8156,7.0498
+device_0416,user_1679,179.154.26.111,iOS,Kano,12.0022,8.5919
+device_0416,user_1415,162.58.178.253,Windows,Port Harcourt,4.8156,7.0498
+device_0417,user_1880,43.72.233.83,iOS,Kaduna,10.5105,7.4165
+device_0417,user_0095,103.48.242.109,Android,Lagos,6.5244,3.3792
+device_0418,user_0893,60.209.79.181,iOS,Lagos,6.5244,3.3792
+device_0418,user_1881,177.235.72.199,Android,Ibadan,7.3775,3.947
+device_0419,user_0755,40.234.177.1,Android,Enugu,6.5247,7.5186
+device_0419,user_1109,141.134.95.28,Android,Kano,12.0022,8.5919
+device_0420,user_0414,191.188.110.60,Android,Kano,12.0022,8.5919
+device_0420,user_0393,26.118.23.13,Android,Lagos,6.5244,3.3792
+device_0421,user_0695,157.116.210.235,Windows,Enugu,6.5247,7.5186
+device_0421,user_1656,214.103.181.174,Android,Kaduna,10.5105,7.4165
+device_0422,user_0843,25.36.60.16,iOS,Abuja,9.0579,7.4951
+device_0422,user_1524,7.195.16.5,Windows,Lagos,6.5244,3.3792
+device_0423,user_0603,63.196.158.162,Windows,Ibadan,7.3775,3.947
+device_0423,user_0581,223.10.174.254,iOS,Port Harcourt,4.8156,7.0498
+device_0424,user_1939,174.152.129.135,Android,Enugu,6.5247,7.5186
+device_0424,user_0132,85.204.11.156,Android,Benin City,6.3382,5.6258
+device_0425,user_0790,47.201.40.197,Android,Enugu,6.5247,7.5186
+device_0425,user_0648,151.64.73.118,Windows,Abuja,9.0579,7.4951
+device_0426,user_1337,201.80.120.30,Android,Benin City,6.3382,5.6258
+device_0426,user_1722,157.67.215.29,iOS,Lagos,6.5244,3.3792
+device_0427,user_0220,113.255.15.16,Android,Kaduna,10.5105,7.4165
+device_0427,user_0975,16.241.139.225,iOS,Enugu,6.5247,7.5186
+device_0428,user_1461,101.60.206.11,Windows,Kano,12.0022,8.5919
+device_0428,user_1069,211.95.250.205,iOS,Lagos,6.5244,3.3792
+device_0429,user_1813,218.251.215.195,iOS,Abuja,9.0579,7.4951
+device_0429,user_1215,186.103.75.158,Windows,Ibadan,7.3775,3.947
+device_0430,user_1543,26.46.140.171,Windows,Abuja,9.0579,7.4951
+device_0430,user_1402,148.113.210.120,Android,Benin City,6.3382,5.6258
+device_0431,user_0787,139.154.80.84,iOS,Lagos,6.5244,3.3792
+device_0431,user_0690,140.181.232.121,Windows,Benin City,6.3382,5.6258
+device_0432,user_1357,202.104.201.121,Windows,Port Harcourt,4.8156,7.0498
+device_0432,user_0038,45.135.195.90,Windows,Kaduna,10.5105,7.4165
+device_0433,user_1316,222.249.161.53,Windows,Kaduna,10.5105,7.4165
+device_0433,user_0689,221.229.211.57,Android,Port Harcourt,4.8156,7.0498
+device_0434,user_0161,21.213.67.52,Windows,Abuja,9.0579,7.4951
+device_0434,user_1354,206.183.148.172,Android,Kaduna,10.5105,7.4165
+device_0435,user_1909,82.244.20.98,Android,Kano,12.0022,8.5919
+device_0435,user_1127,222.39.96.120,Android,Lagos,6.5244,3.3792
+device_0436,user_0160,212.183.20.91,iOS,Lagos,6.5244,3.3792
+device_0436,user_1822,55.138.156.4,Windows,Kano,12.0022,8.5919
+device_0437,user_1658,72.117.71.107,Windows,Enugu,6.5247,7.5186
+device_0437,user_1077,196.173.168.177,iOS,Kaduna,10.5105,7.4165
+device_0438,user_1963,218.81.239.168,Windows,Lagos,6.5244,3.3792
+device_0438,user_1057,85.152.124.229,iOS,Ibadan,7.3775,3.947
+device_0439,user_0241,159.198.150.55,Android,Benin City,6.3382,5.6258
+device_0439,user_0966,216.229.43.177,iOS,Benin City,6.3382,5.6258
+device_0440,user_0889,118.228.7.210,iOS,Abuja,9.0579,7.4951
+device_0440,user_0112,218.37.105.64,iOS,Enugu,6.5247,7.5186
+device_0441,user_1013,154.17.96.37,iOS,Kaduna,10.5105,7.4165
+device_0441,user_0317,28.230.61.121,Android,Benin City,6.3382,5.6258
+device_0442,user_0022,158.142.226.222,Windows,Kaduna,10.5105,7.4165
+device_0442,user_1581,161.72.73.111,iOS,Kaduna,10.5105,7.4165
+device_0443,user_0823,209.144.82.217,Android,Kano,12.0022,8.5919
+device_0443,user_1670,148.199.45.116,Android,Enugu,6.5247,7.5186
+device_0444,user_1141,163.188.86.134,Windows,Enugu,6.5247,7.5186
+device_0444,user_0700,178.2.147.74,Windows,Port Harcourt,4.8156,7.0498
+device_0445,user_1666,223.162.138.241,iOS,Kano,12.0022,8.5919
+device_0445,user_1018,11.48.190.121,Android,Abuja,9.0579,7.4951
+device_0446,user_1957,138.35.4.41,Windows,Benin City,6.3382,5.6258
+device_0446,user_1235,205.66.235.118,iOS,Kano,12.0022,8.5919
+device_0447,user_1441,167.22.155.115,Windows,Kaduna,10.5105,7.4165
+device_0447,user_1136,92.240.40.130,Android,Enugu,6.5247,7.5186
+device_0448,user_1067,210.119.29.53,iOS,Kaduna,10.5105,7.4165
+device_0448,user_0127,199.39.252.76,Android,Kaduna,10.5105,7.4165
+device_0449,user_0875,138.133.86.176,Windows,Benin City,6.3382,5.6258
+device_0449,user_0157,29.166.114.101,iOS,Enugu,6.5247,7.5186
+device_0450,user_1808,204.182.101.162,Android,Lagos,6.5244,3.3792
+device_0450,user_0826,114.45.189.233,iOS,Enugu,6.5247,7.5186
+device_0451,user_1417,63.190.25.196,Android,Port Harcourt,4.8156,7.0498
+device_0451,user_1890,155.159.241.172,Windows,Port Harcourt,4.8156,7.0498
+device_0452,user_0851,196.212.106.19,Android,Kaduna,10.5105,7.4165
+device_0452,user_0511,194.128.32.66,Android,Port Harcourt,4.8156,7.0498
+device_0453,user_1937,125.90.175.122,Windows,Ibadan,7.3775,3.947
+device_0453,user_0044,217.220.217.229,iOS,Benin City,6.3382,5.6258
+device_0454,user_1131,215.193.101.73,Windows,Enugu,6.5247,7.5186
+device_0454,user_0218,3.183.171.38,Windows,Lagos,6.5244,3.3792
+device_0455,user_0442,1.135.35.82,Windows,Port Harcourt,4.8156,7.0498
+device_0455,user_1853,175.249.39.24,iOS,Kaduna,10.5105,7.4165
+device_0456,user_0314,117.30.188.221,iOS,Benin City,6.3382,5.6258
+device_0456,user_0176,170.88.135.135,Windows,Abuja,9.0579,7.4951
+device_0457,user_0227,160.111.59.15,Windows,Port Harcourt,4.8156,7.0498
+device_0457,user_1726,191.136.234.26,iOS,Benin City,6.3382,5.6258
+device_0458,user_1695,5.154.49.126,Windows,Benin City,6.3382,5.6258
+device_0458,user_1929,220.110.97.248,Android,Kano,12.0022,8.5919
+device_0459,user_0266,81.112.185.31,Android,Abuja,9.0579,7.4951
+device_0459,user_0869,59.167.113.252,iOS,Port Harcourt,4.8156,7.0498
+device_0460,user_0837,214.53.211.100,Windows,Enugu,6.5247,7.5186
+device_0460,user_1402,161.179.157.165,iOS,Abuja,9.0579,7.4951
+device_0461,user_0488,185.221.126.43,Windows,Kano,12.0022,8.5919
+device_0461,user_0701,167.165.8.201,Android,Kaduna,10.5105,7.4165
+device_0462,user_0686,179.5.3.148,Windows,Kano,12.0022,8.5919
+device_0462,user_1313,201.35.128.192,Android,Kaduna,10.5105,7.4165
+device_0463,user_0995,128.170.246.185,Android,Abuja,9.0579,7.4951
+device_0463,user_0356,141.132.218.188,iOS,Abuja,9.0579,7.4951
+device_0464,user_1680,208.13.2.242,Windows,Port Harcourt,4.8156,7.0498
+device_0464,user_1767,11.84.224.99,Android,Kaduna,10.5105,7.4165
+device_0465,user_0871,88.161.74.82,Windows,Benin City,6.3382,5.6258
+device_0465,user_1973,106.22.44.206,Windows,Benin City,6.3382,5.6258
+device_0466,user_0203,175.36.126.187,Windows,Abuja,9.0579,7.4951
+device_0466,user_1236,62.120.205.174,iOS,Kano,12.0022,8.5919
+device_0467,user_0551,170.180.46.86,Windows,Port Harcourt,4.8156,7.0498
+device_0467,user_1810,138.205.15.97,iOS,Port Harcourt,4.8156,7.0498
+device_0468,user_0322,193.75.53.153,Android,Ibadan,7.3775,3.947
+device_0468,user_0593,189.73.146.218,Android,Ibadan,7.3775,3.947
+device_0469,user_0180,141.183.194.77,iOS,Ibadan,7.3775,3.947
+device_0469,user_0498,53.114.8.130,iOS,Lagos,6.5244,3.3792
+device_0470,user_1343,169.150.231.157,iOS,Benin City,6.3382,5.6258
+device_0470,user_0082,205.133.79.173,Windows,Port Harcourt,4.8156,7.0498
+device_0471,user_0302,206.131.51.62,Android,Abuja,9.0579,7.4951
+device_0471,user_0261,209.40.241.101,iOS,Kano,12.0022,8.5919
+device_0472,user_0783,212.102.243.128,Windows,Kaduna,10.5105,7.4165
+device_0472,user_1223,89.90.215.226,iOS,Enugu,6.5247,7.5186
+device_0473,user_1263,132.213.154.137,Android,Abuja,9.0579,7.4951
+device_0473,user_0913,23.3.38.1,Windows,Benin City,6.3382,5.6258
+device_0474,user_0691,206.40.63.233,iOS,Abuja,9.0579,7.4951
+device_0474,user_0943,179.196.52.113,Windows,Kaduna,10.5105,7.4165
+device_0475,user_0682,175.206.131.176,Android,Benin City,6.3382,5.6258
+device_0475,user_1318,222.139.184.117,Android,Port Harcourt,4.8156,7.0498
+device_0476,user_1535,215.226.175.15,Windows,Enugu,6.5247,7.5186
+device_0476,user_0688,214.16.59.72,Android,Lagos,6.5244,3.3792
+device_0477,user_1904,190.204.177.147,iOS,Port Harcourt,4.8156,7.0498
+device_0477,user_0395,129.247.227.12,Android,Port Harcourt,4.8156,7.0498
+device_0478,user_1772,214.199.6.51,Windows,Benin City,6.3382,5.6258
+device_0478,user_1161,216.140.61.241,iOS,Ibadan,7.3775,3.947
+device_0479,user_0838,201.246.23.27,Android,Kano,12.0022,8.5919
+device_0479,user_0877,150.104.39.58,Android,Kano,12.0022,8.5919
+device_0480,user_0822,202.28.128.68,Android,Kano,12.0022,8.5919
+device_0480,user_1152,186.221.212.39,Windows,Kano,12.0022,8.5919
+device_0481,user_0048,195.144.153.157,Windows,Abuja,9.0579,7.4951
+device_0481,user_1699,76.182.70.109,Windows,Port Harcourt,4.8156,7.0498
+device_0482,user_0788,93.61.144.52,Android,Port Harcourt,4.8156,7.0498
+device_0482,user_0292,178.49.164.225,Windows,Benin City,6.3382,5.6258
+device_0483,user_1651,193.171.171.147,Android,Lagos,6.5244,3.3792
+device_0483,user_0535,198.102.168.77,Android,Abuja,9.0579,7.4951
+device_0484,user_0310,80.214.90.41,Windows,Kano,12.0022,8.5919
+device_0484,user_0536,6.30.88.245,Windows,Ibadan,7.3775,3.947
+device_0485,user_1926,142.57.55.21,Windows,Enugu,6.5247,7.5186
+device_0485,user_0638,157.253.189.90,iOS,Lagos,6.5244,3.3792
+device_0486,user_0233,170.57.54.62,Windows,Kano,12.0022,8.5919
+device_0486,user_1232,167.88.212.253,iOS,Kano,12.0022,8.5919
+device_0487,user_0604,74.198.254.50,Windows,Ibadan,7.3775,3.947
+device_0487,user_0093,189.156.114.120,iOS,Enugu,6.5247,7.5186
+device_0488,user_0326,204.104.60.216,Android,Kaduna,10.5105,7.4165
+device_0488,user_0224,43.137.239.8,Android,Lagos,6.5244,3.3792
+device_0489,user_0966,164.214.130.154,iOS,Kaduna,10.5105,7.4165
+device_0489,user_0889,151.39.36.143,iOS,Kaduna,10.5105,7.4165
+device_0490,user_1815,194.90.47.139,iOS,Ibadan,7.3775,3.947
+device_0490,user_0010,166.119.236.152,iOS,Port Harcourt,4.8156,7.0498
+device_0491,user_1352,166.232.58.52,Windows,Benin City,6.3382,5.6258
+device_0491,user_1035,32.174.222.158,iOS,Benin City,6.3382,5.6258
+device_0492,user_0034,200.62.0.221,iOS,Port Harcourt,4.8156,7.0498
+device_0492,user_0446,146.33.106.55,iOS,Abuja,9.0579,7.4951
+device_0493,user_1475,216.5.166.100,iOS,Ibadan,7.3775,3.947
+device_0493,user_1763,98.157.33.126,iOS,Abuja,9.0579,7.4951
+device_0494,user_1243,25.46.78.15,Android,Kaduna,10.5105,7.4165
+device_0494,user_0440,67.250.75.118,Android,Port Harcourt,4.8156,7.0498
+device_0495,user_0652,190.165.89.85,iOS,Lagos,6.5244,3.3792
+device_0495,user_1558,30.54.220.36,Windows,Enugu,6.5247,7.5186
+device_0496,user_0594,223.205.5.118,Android,Enugu,6.5247,7.5186
+device_0496,user_0228,217.41.81.95,iOS,Port Harcourt,4.8156,7.0498
+device_0497,user_1958,118.75.249.46,Android,Benin City,6.3382,5.6258
+device_0497,user_0343,188.152.93.137,iOS,Port Harcourt,4.8156,7.0498
+device_0498,user_1103,194.79.205.213,iOS,Kaduna,10.5105,7.4165
+device_0498,user_1376,80.37.150.72,iOS,Kano,12.0022,8.5919
+device_0499,user_1419,157.211.3.185,Android,Lagos,6.5244,3.3792
+device_0499,user_1313,180.58.252.218,Windows,Enugu,6.5247,7.5186
+device_0500,user_1478,77.39.182.66,Android,Kaduna,10.5105,7.4165
+device_0500,user_1866,222.126.166.146,Windows,Ibadan,7.3775,3.947
+device_0501,user_1694,55.96.150.18,Android,Benin City,6.3382,5.6258
+device_0501,user_0988,147.207.127.237,iOS,Lagos,6.5244,3.3792
+device_0502,user_1151,197.136.59.76,Windows,Kaduna,10.5105,7.4165
+device_0502,user_1725,216.214.227.121,iOS,Kaduna,10.5105,7.4165
+device_0503,user_0908,218.2.77.210,Android,Lagos,6.5244,3.3792
+device_0503,user_1566,163.153.173.123,Android,Enugu,6.5247,7.5186
+device_0504,user_1921,77.164.69.215,Windows,Kano,12.0022,8.5919
+device_0504,user_1382,202.161.248.68,iOS,Benin City,6.3382,5.6258
+device_0505,user_0526,160.187.109.185,Android,Benin City,6.3382,5.6258
+device_0505,user_1336,152.253.96.7,Android,Enugu,6.5247,7.5186
+device_0506,user_0074,1.235.192.83,iOS,Ibadan,7.3775,3.947
+device_0506,user_1569,171.218.78.98,Android,Kano,12.0022,8.5919
+device_0507,user_1894,141.42.40.183,Windows,Enugu,6.5247,7.5186
+device_0507,user_0195,7.220.70.99,Windows,Kaduna,10.5105,7.4165
+device_0508,user_1866,69.243.98.152,Windows,Kano,12.0022,8.5919
+device_0508,user_0028,88.157.161.88,Android,Abuja,9.0579,7.4951
+device_0509,user_0705,199.85.191.151,iOS,Abuja,9.0579,7.4951
+device_0509,user_1020,182.224.61.89,iOS,Benin City,6.3382,5.6258
+device_0510,user_0015,219.29.211.81,Android,Benin City,6.3382,5.6258
+device_0510,user_1446,188.27.228.228,Windows,Ibadan,7.3775,3.947
+device_0511,user_1612,191.106.128.50,Windows,Enugu,6.5247,7.5186
+device_0511,user_0804,150.202.76.201,Android,Lagos,6.5244,3.3792
+device_0512,user_1616,101.77.14.114,Android,Lagos,6.5244,3.3792
+device_0512,user_1428,220.240.13.20,iOS,Benin City,6.3382,5.6258
+device_0513,user_0939,213.239.32.254,Android,Kaduna,10.5105,7.4165
+device_0513,user_1659,161.62.3.122,iOS,Port Harcourt,4.8156,7.0498
+device_0514,user_1554,134.248.32.159,Android,Benin City,6.3382,5.6258
+device_0514,user_0966,152.56.76.253,Windows,Enugu,6.5247,7.5186
+device_0515,user_1637,206.117.19.239,Windows,Kano,12.0022,8.5919
+device_0515,user_1927,164.224.93.5,Windows,Benin City,6.3382,5.6258
+device_0516,user_1100,149.105.80.183,Windows,Kaduna,10.5105,7.4165
+device_0516,user_0228,59.32.5.39,iOS,Kano,12.0022,8.5919
+device_0517,user_0961,145.101.17.62,iOS,Lagos,6.5244,3.3792
+device_0517,user_1320,203.172.162.232,Windows,Benin City,6.3382,5.6258
+device_0518,user_1533,147.221.75.64,iOS,Abuja,9.0579,7.4951
+device_0518,user_0714,129.107.19.15,Windows,Kano,12.0022,8.5919
+device_0519,user_0983,118.247.184.255,Windows,Lagos,6.5244,3.3792
+device_0519,user_1989,213.18.145.130,iOS,Kaduna,10.5105,7.4165
+device_0520,user_0572,162.4.113.162,Windows,Ibadan,7.3775,3.947
+device_0520,user_1561,217.161.58.165,Windows,Lagos,6.5244,3.3792
+device_0521,user_1606,205.7.17.24,Android,Kaduna,10.5105,7.4165
+device_0521,user_0614,110.67.5.187,Android,Enugu,6.5247,7.5186
+device_0522,user_0325,148.49.167.67,Android,Ibadan,7.3775,3.947
+device_0522,user_1386,129.60.79.244,Android,Abuja,9.0579,7.4951
+device_0523,user_1692,196.10.143.67,iOS,Lagos,6.5244,3.3792
+device_0523,user_0874,202.104.189.121,iOS,Benin City,6.3382,5.6258
+device_0524,user_0358,223.202.156.244,iOS,Port Harcourt,4.8156,7.0498
+device_0524,user_1729,195.71.63.93,iOS,Ibadan,7.3775,3.947
+device_0525,user_1810,197.247.197.240,Windows,Kaduna,10.5105,7.4165
+device_0525,user_0323,183.77.152.64,Windows,Lagos,6.5244,3.3792
+device_0526,user_1721,94.83.174.57,Windows,Port Harcourt,4.8156,7.0498
+device_0526,user_1349,209.2.27.84,Windows,Ibadan,7.3775,3.947
+device_0527,user_1648,94.141.88.230,Windows,Benin City,6.3382,5.6258
+device_0527,user_1848,207.54.233.243,Windows,Kaduna,10.5105,7.4165
+device_0528,user_0164,212.205.99.198,iOS,Enugu,6.5247,7.5186
+device_0528,user_1596,73.99.235.201,iOS,Port Harcourt,4.8156,7.0498
+device_0529,user_1627,203.1.133.101,Windows,Benin City,6.3382,5.6258
+device_0529,user_0797,148.38.203.71,Windows,Benin City,6.3382,5.6258
+device_0530,user_0454,169.13.1.112,Windows,Kano,12.0022,8.5919
+device_0530,user_1992,193.37.245.227,Android,Kaduna,10.5105,7.4165
+device_0531,user_1176,217.31.33.81,iOS,Ibadan,7.3775,3.947
+device_0531,user_1760,94.195.52.200,Android,Kano,12.0022,8.5919
+device_0532,user_1150,133.198.198.159,iOS,Kano,12.0022,8.5919
+device_0532,user_0192,125.218.115.116,Windows,Ibadan,7.3775,3.947
+device_0533,user_0626,106.252.5.169,iOS,Kaduna,10.5105,7.4165
+device_0533,user_1797,202.76.99.100,iOS,Kaduna,10.5105,7.4165
+device_0534,user_0529,200.147.190.6,iOS,Kano,12.0022,8.5919
+device_0534,user_1033,122.160.95.44,Windows,Abuja,9.0579,7.4951
+device_0535,user_0091,202.130.16.205,iOS,Enugu,6.5247,7.5186
+device_0535,user_0138,50.73.147.62,Android,Benin City,6.3382,5.6258
+device_0536,user_0480,16.184.221.21,Android,Kano,12.0022,8.5919
+device_0536,user_0448,211.226.218.193,Windows,Kano,12.0022,8.5919
+device_0537,user_1356,148.93.59.248,iOS,Abuja,9.0579,7.4951
+device_0537,user_0868,136.177.18.103,Windows,Kaduna,10.5105,7.4165
+device_0538,user_0339,211.59.97.47,Windows,Kano,12.0022,8.5919
+device_0538,user_1984,155.74.167.202,Android,Kaduna,10.5105,7.4165
+device_0539,user_1075,164.55.203.142,Windows,Ibadan,7.3775,3.947
+device_0539,user_1730,195.21.71.57,Windows,Kano,12.0022,8.5919
+device_0540,user_0465,194.220.149.222,Android,Kano,12.0022,8.5919
+device_0540,user_0717,27.18.220.45,Windows,Abuja,9.0579,7.4951
+device_0541,user_0798,105.251.245.161,Android,Ibadan,7.3775,3.947
+device_0541,user_0474,65.181.98.146,Windows,Lagos,6.5244,3.3792
+device_0542,user_0400,98.71.136.117,Windows,Ibadan,7.3775,3.947
+device_0542,user_1462,174.175.186.189,Android,Ibadan,7.3775,3.947
+device_0543,user_1901,129.200.238.183,iOS,Abuja,9.0579,7.4951
+device_0543,user_0604,95.251.33.109,Windows,Benin City,6.3382,5.6258
+device_0544,user_0931,49.68.83.226,Android,Kaduna,10.5105,7.4165
+device_0544,user_0996,193.119.50.109,Android,Port Harcourt,4.8156,7.0498
+device_0545,user_0921,44.216.3.203,iOS,Port Harcourt,4.8156,7.0498
+device_0545,user_0820,211.217.105.88,iOS,Kaduna,10.5105,7.4165
+device_0546,user_0656,222.45.180.88,iOS,Ibadan,7.3775,3.947
+device_0546,user_0597,184.253.0.77,iOS,Benin City,6.3382,5.6258
+device_0547,user_1532,185.198.2.206,Android,Lagos,6.5244,3.3792
+device_0547,user_1176,220.192.19.178,Windows,Ibadan,7.3775,3.947
+device_0548,user_0513,100.128.172.143,Android,Lagos,6.5244,3.3792
+device_0548,user_1526,190.254.118.192,Android,Enugu,6.5247,7.5186
+device_0549,user_1877,144.223.181.60,iOS,Lagos,6.5244,3.3792
+device_0549,user_1924,164.248.230.170,Android,Kaduna,10.5105,7.4165
+device_0550,user_1795,198.171.0.185,Android,Kano,12.0022,8.5919
+device_0550,user_1699,197.42.139.223,iOS,Lagos,6.5244,3.3792
+device_0551,user_1029,155.213.57.70,iOS,Abuja,9.0579,7.4951
+device_0551,user_0499,173.220.224.31,iOS,Kano,12.0022,8.5919
+device_0552,user_1684,202.55.70.75,Android,Kaduna,10.5105,7.4165
+device_0552,user_0716,223.26.225.60,iOS,Kaduna,10.5105,7.4165
+device_0553,user_1141,30.30.216.58,Android,Ibadan,7.3775,3.947
+device_0553,user_1508,204.129.141.71,Android,Benin City,6.3382,5.6258
+device_0554,user_0600,202.132.8.175,Windows,Kaduna,10.5105,7.4165
+device_0554,user_0665,103.214.62.25,Windows,Kano,12.0022,8.5919
+device_0555,user_1974,83.111.200.116,Android,Port Harcourt,4.8156,7.0498
+device_0555,user_1702,13.232.145.40,iOS,Benin City,6.3382,5.6258
+device_0556,user_0467,206.94.35.182,Android,Ibadan,7.3775,3.947
+device_0556,user_0160,54.17.12.18,iOS,Enugu,6.5247,7.5186
+device_0557,user_0269,178.91.195.87,Android,Benin City,6.3382,5.6258
+device_0557,user_1079,28.206.233.198,Windows,Enugu,6.5247,7.5186
+device_0558,user_0227,101.137.232.52,Android,Abuja,9.0579,7.4951
+device_0558,user_0848,125.53.101.76,iOS,Port Harcourt,4.8156,7.0498
+device_0559,user_0148,182.67.185.150,Android,Benin City,6.3382,5.6258
+device_0559,user_1069,198.39.152.93,iOS,Lagos,6.5244,3.3792
+device_0560,user_1167,219.166.35.28,Android,Enugu,6.5247,7.5186
+device_0560,user_1773,186.162.6.52,iOS,Kaduna,10.5105,7.4165
+device_0561,user_1807,45.77.58.223,iOS,Benin City,6.3382,5.6258
+device_0561,user_0631,124.31.176.244,iOS,Lagos,6.5244,3.3792
+device_0562,user_1363,159.30.97.242,Windows,Benin City,6.3382,5.6258
+device_0562,user_0412,213.70.30.14,Android,Ibadan,7.3775,3.947
+device_0563,user_1755,139.150.92.26,iOS,Abuja,9.0579,7.4951
+device_0563,user_0519,23.108.59.50,Android,Kano,12.0022,8.5919
+device_0564,user_1367,218.215.1.24,Windows,Enugu,6.5247,7.5186
+device_0564,user_0386,198.157.69.155,Windows,Kano,12.0022,8.5919
+device_0565,user_1496,158.121.145.51,Windows,Abuja,9.0579,7.4951
+device_0565,user_0274,223.82.139.182,iOS,Kano,12.0022,8.5919
+device_0566,user_0352,198.21.25.151,Android,Ibadan,7.3775,3.947
+device_0566,user_1089,44.99.250.21,iOS,Port Harcourt,4.8156,7.0498
+device_0567,user_1102,189.64.65.225,iOS,Port Harcourt,4.8156,7.0498
+device_0567,user_0597,61.33.209.10,iOS,Benin City,6.3382,5.6258
+device_0568,user_1659,206.161.78.207,Windows,Kaduna,10.5105,7.4165
+device_0568,user_1225,51.8.188.103,Android,Ibadan,7.3775,3.947
+device_0569,user_1685,171.238.104.67,Windows,Abuja,9.0579,7.4951
+device_0569,user_0557,58.12.112.113,Windows,Kaduna,10.5105,7.4165
+device_0570,user_0112,1.255.245.167,Android,Benin City,6.3382,5.6258
+device_0570,user_1114,210.101.121.193,Android,Abuja,9.0579,7.4951
+device_0571,user_0140,25.253.0.244,Windows,Ibadan,7.3775,3.947
+device_0571,user_1312,68.189.6.3,Android,Port Harcourt,4.8156,7.0498
+device_0572,user_1924,195.35.51.109,Windows,Benin City,6.3382,5.6258
+device_0572,user_0729,106.142.161.143,Android,Kaduna,10.5105,7.4165
+device_0573,user_0588,194.184.124.221,Windows,Ibadan,7.3775,3.947
+device_0573,user_0410,33.98.139.82,Android,Kaduna,10.5105,7.4165
+device_0574,user_0376,69.132.205.249,Android,Kaduna,10.5105,7.4165
+device_0574,user_1407,99.196.78.197,Android,Kaduna,10.5105,7.4165
+device_0575,user_1869,190.187.53.216,iOS,Enugu,6.5247,7.5186
+device_0575,user_1175,137.245.78.123,Windows,Lagos,6.5244,3.3792
+device_0576,user_1858,110.51.180.63,Windows,Kaduna,10.5105,7.4165
+device_0576,user_0750,210.168.17.117,Windows,Kano,12.0022,8.5919
+device_0577,user_0626,137.91.172.187,iOS,Lagos,6.5244,3.3792
+device_0577,user_1342,139.3.151.251,Android,Kano,12.0022,8.5919
+device_0578,user_1392,133.124.128.43,Windows,Ibadan,7.3775,3.947
+device_0578,user_1629,93.106.218.115,Android,Abuja,9.0579,7.4951
+device_0579,user_0994,163.75.226.93,iOS,Enugu,6.5247,7.5186
+device_0579,user_1583,134.255.167.251,Windows,Abuja,9.0579,7.4951
+device_0580,user_0702,178.31.57.88,Android,Lagos,6.5244,3.3792
+device_0580,user_0461,91.227.80.174,Android,Kaduna,10.5105,7.4165
+device_0581,user_0011,218.162.74.132,iOS,Kano,12.0022,8.5919
+device_0581,user_1179,206.117.86.245,Android,Port Harcourt,4.8156,7.0498
+device_0582,user_1707,109.223.207.218,iOS,Enugu,6.5247,7.5186
+device_0582,user_0476,34.244.243.84,iOS,Enugu,6.5247,7.5186
+device_0583,user_0938,3.199.47.128,iOS,Enugu,6.5247,7.5186
+device_0583,user_0400,87.122.65.164,Windows,Abuja,9.0579,7.4951
+device_0584,user_0807,202.60.181.205,Windows,Port Harcourt,4.8156,7.0498
+device_0584,user_0176,24.167.13.147,Android,Benin City,6.3382,5.6258
+device_0585,user_1364,98.202.137.171,Windows,Port Harcourt,4.8156,7.0498
+device_0585,user_0056,197.155.223.151,Windows,Enugu,6.5247,7.5186
+device_0586,user_1878,195.102.69.36,Windows,Port Harcourt,4.8156,7.0498
+device_0586,user_1875,79.172.44.159,Android,Ibadan,7.3775,3.947
+device_0587,user_0447,11.52.43.12,iOS,Lagos,6.5244,3.3792
+device_0587,user_0202,154.26.110.207,Windows,Kaduna,10.5105,7.4165
+device_0588,user_1720,89.4.20.238,Windows,Enugu,6.5247,7.5186
+device_0588,user_1656,45.137.51.218,Android,Enugu,6.5247,7.5186
+device_0589,user_0737,209.241.218.132,iOS,Ibadan,7.3775,3.947
+device_0589,user_0201,130.174.158.214,Android,Benin City,6.3382,5.6258
+device_0590,user_1353,141.8.253.5,Android,Kano,12.0022,8.5919
+device_0590,user_0362,200.8.107.51,Android,Abuja,9.0579,7.4951
+device_0591,user_0891,46.31.142.143,Windows,Enugu,6.5247,7.5186
+device_0591,user_0453,151.16.60.19,Android,Lagos,6.5244,3.3792
+device_0592,user_0355,200.197.147.78,Android,Ibadan,7.3775,3.947
+device_0592,user_0215,124.169.139.84,Windows,Abuja,9.0579,7.4951
+device_0593,user_0971,149.63.153.169,iOS,Lagos,6.5244,3.3792
+device_0593,user_0554,70.202.244.240,Android,Lagos,6.5244,3.3792
+device_0594,user_0886,200.142.126.127,iOS,Lagos,6.5244,3.3792
+device_0594,user_0022,130.108.19.165,Android,Kaduna,10.5105,7.4165
+device_0595,user_0154,48.16.126.169,Android,Ibadan,7.3775,3.947
+device_0595,user_1209,136.34.95.123,Windows,Port Harcourt,4.8156,7.0498
+device_0596,user_0248,207.44.166.197,Android,Kano,12.0022,8.5919
+device_0596,user_0748,180.235.170.6,Windows,Benin City,6.3382,5.6258
+device_0597,user_0804,205.172.51.172,Android,Benin City,6.3382,5.6258
+device_0597,user_0133,207.89.122.157,Android,Kano,12.0022,8.5919
+device_0598,user_0320,223.121.247.228,iOS,Ibadan,7.3775,3.947
+device_0598,user_0389,205.234.91.8,iOS,Kano,12.0022,8.5919
+device_0599,user_0433,223.137.187.40,Windows,Lagos,6.5244,3.3792
+device_0599,user_1045,182.30.25.6,Windows,Port Harcourt,4.8156,7.0498
+device_0600,user_0872,128.130.47.152,Windows,Enugu,6.5247,7.5186
+device_0600,user_1623,106.7.225.107,Android,Kaduna,10.5105,7.4165
+device_0601,user_1688,96.201.77.106,Windows,Benin City,6.3382,5.6258
+device_0601,user_1148,136.35.238.109,Windows,Enugu,6.5247,7.5186
+device_0602,user_1102,149.244.224.134,Windows,Benin City,6.3382,5.6258
+device_0602,user_0857,140.70.53.186,iOS,Enugu,6.5247,7.5186
+device_0603,user_1991,223.210.209.168,iOS,Port Harcourt,4.8156,7.0498
+device_0603,user_0050,113.218.171.249,Android,Enugu,6.5247,7.5186
+device_0604,user_1751,175.44.236.122,Android,Kaduna,10.5105,7.4165
+device_0604,user_0175,48.161.16.99,iOS,Ibadan,7.3775,3.947
+device_0605,user_0869,199.10.255.206,iOS,Port Harcourt,4.8156,7.0498
+device_0605,user_0252,131.250.168.168,Windows,Lagos,6.5244,3.3792
+device_0606,user_0965,192.102.132.149,iOS,Enugu,6.5247,7.5186
+device_0606,user_1269,216.232.53.226,iOS,Port Harcourt,4.8156,7.0498
+device_0607,user_0738,81.55.193.45,iOS,Ibadan,7.3775,3.947
+device_0607,user_1129,178.252.6.218,iOS,Ibadan,7.3775,3.947
+device_0608,user_1216,211.70.124.245,iOS,Abuja,9.0579,7.4951
+device_0608,user_1339,138.14.165.208,Android,Benin City,6.3382,5.6258
+device_0609,user_0301,109.206.87.17,Android,Ibadan,7.3775,3.947
+device_0609,user_0547,217.235.59.59,iOS,Kano,12.0022,8.5919
+device_0610,user_1977,197.219.214.183,Android,Lagos,6.5244,3.3792
+device_0610,user_0715,130.27.228.151,Windows,Ibadan,7.3775,3.947
+device_0611,user_1957,179.162.230.204,iOS,Ibadan,7.3775,3.947
+device_0611,user_0778,193.156.118.61,iOS,Ibadan,7.3775,3.947
+device_0612,user_0267,212.171.5.32,Android,Kano,12.0022,8.5919
+device_0612,user_1193,60.84.189.218,Android,Ibadan,7.3775,3.947
+device_0613,user_1009,167.185.32.153,Windows,Abuja,9.0579,7.4951
+device_0613,user_0550,143.162.156.198,Android,Kaduna,10.5105,7.4165
+device_0614,user_1478,50.190.229.184,iOS,Ibadan,7.3775,3.947
+device_0614,user_1674,102.20.86.36,Windows,Ibadan,7.3775,3.947
+device_0615,user_1315,53.240.3.18,iOS,Benin City,6.3382,5.6258
+device_0615,user_1587,128.186.136.230,iOS,Enugu,6.5247,7.5186
+device_0616,user_1822,13.226.191.52,iOS,Benin City,6.3382,5.6258
+device_0616,user_1824,215.45.224.82,iOS,Kano,12.0022,8.5919
+device_0617,user_1164,117.110.138.85,iOS,Kaduna,10.5105,7.4165
+device_0617,user_1169,211.206.19.71,Windows,Abuja,9.0579,7.4951
+device_0618,user_1448,211.41.245.228,iOS,Kaduna,10.5105,7.4165
+device_0618,user_0313,93.98.129.119,iOS,Ibadan,7.3775,3.947
+device_0619,user_0183,216.170.255.239,iOS,Benin City,6.3382,5.6258
+device_0619,user_1687,160.238.141.158,Windows,Lagos,6.5244,3.3792
+device_0620,user_0712,170.124.52.219,Windows,Ibadan,7.3775,3.947
+device_0620,user_0127,208.20.52.209,Android,Port Harcourt,4.8156,7.0498
+device_0621,user_1310,98.102.195.97,Windows,Kano,12.0022,8.5919
+device_0621,user_1846,189.58.18.32,iOS,Enugu,6.5247,7.5186
+device_0622,user_1276,194.61.117.1,Android,Port Harcourt,4.8156,7.0498
+device_0622,user_1801,215.169.78.15,Android,Benin City,6.3382,5.6258
+device_0623,user_0699,86.11.175.125,Windows,Enugu,6.5247,7.5186
+device_0623,user_0385,203.216.26.0,iOS,Ibadan,7.3775,3.947
+device_0624,user_1253,82.142.26.51,iOS,Benin City,6.3382,5.6258
+device_0624,user_0270,202.0.83.83,Windows,Kaduna,10.5105,7.4165
+device_0625,user_1794,7.197.119.183,iOS,Kaduna,10.5105,7.4165
+device_0625,user_0810,143.54.40.58,Windows,Port Harcourt,4.8156,7.0498
+device_0626,user_0414,131.141.128.234,Android,Benin City,6.3382,5.6258
+device_0626,user_0197,24.98.27.173,Windows,Port Harcourt,4.8156,7.0498
+device_0627,user_1346,22.88.90.234,Android,Kaduna,10.5105,7.4165
+device_0627,user_1079,212.12.34.78,Windows,Lagos,6.5244,3.3792
+device_0628,user_0830,140.208.99.136,Android,Lagos,6.5244,3.3792
+device_0628,user_1226,147.81.207.62,Android,Lagos,6.5244,3.3792
+device_0629,user_1806,153.58.252.195,Android,Enugu,6.5247,7.5186
+device_0629,user_1644,41.111.172.253,Android,Ibadan,7.3775,3.947
+device_0630,user_0627,153.5.179.7,Android,Port Harcourt,4.8156,7.0498
+device_0630,user_0603,201.193.148.36,Windows,Ibadan,7.3775,3.947
+device_0631,user_1161,164.120.108.83,iOS,Kaduna,10.5105,7.4165
+device_0631,user_1445,79.245.117.232,Windows,Lagos,6.5244,3.3792
+device_0632,user_1838,97.197.26.216,Windows,Kaduna,10.5105,7.4165
+device_0632,user_1080,180.51.198.189,Android,Kaduna,10.5105,7.4165
+device_0633,user_1585,155.166.4.201,Windows,Lagos,6.5244,3.3792
+device_0633,user_1009,133.131.228.102,Android,Enugu,6.5247,7.5186
+device_0634,user_0070,19.37.22.183,Windows,Lagos,6.5244,3.3792
+device_0634,user_0910,205.190.198.119,Windows,Kano,12.0022,8.5919
+device_0635,user_1937,157.106.105.134,Android,Kano,12.0022,8.5919
+device_0635,user_0593,16.164.109.33,Android,Enugu,6.5247,7.5186
+device_0636,user_1395,89.174.171.111,Android,Abuja,9.0579,7.4951
+device_0636,user_1640,130.50.32.24,Android,Port Harcourt,4.8156,7.0498
+device_0637,user_0599,196.120.148.80,Windows,Ibadan,7.3775,3.947
+device_0637,user_0513,216.79.88.236,iOS,Kano,12.0022,8.5919
+device_0638,user_1895,209.225.65.51,iOS,Kano,12.0022,8.5919
+device_0638,user_0083,150.178.49.61,iOS,Abuja,9.0579,7.4951
+device_0639,user_0993,39.49.152.71,iOS,Enugu,6.5247,7.5186
+device_0639,user_1066,205.52.87.194,Windows,Ibadan,7.3775,3.947
+device_0640,user_1689,71.6.242.24,iOS,Ibadan,7.3775,3.947
+device_0640,user_0838,1.204.29.103,Windows,Abuja,9.0579,7.4951
+device_0641,user_1957,207.0.66.173,Android,Lagos,6.5244,3.3792
+device_0641,user_0605,191.217.23.48,iOS,Enugu,6.5247,7.5186
+device_0642,user_0809,61.121.104.142,Windows,Enugu,6.5247,7.5186
+device_0642,user_0132,209.188.164.86,Android,Kaduna,10.5105,7.4165
+device_0643,user_1418,19.72.92.68,Windows,Lagos,6.5244,3.3792
+device_0643,user_1088,116.8.167.185,Android,Port Harcourt,4.8156,7.0498
+device_0644,user_0289,66.39.30.4,iOS,Kaduna,10.5105,7.4165
+device_0644,user_0375,191.102.204.26,Windows,Benin City,6.3382,5.6258
+device_0645,user_0768,164.92.74.5,Windows,Abuja,9.0579,7.4951
+device_0645,user_0466,191.150.213.235,Android,Lagos,6.5244,3.3792
+device_0646,user_1921,166.204.178.0,Windows,Ibadan,7.3775,3.947
+device_0646,user_1236,170.163.104.6,iOS,Kaduna,10.5105,7.4165
+device_0647,user_1171,134.80.171.159,Android,Lagos,6.5244,3.3792
+device_0647,user_1596,68.31.232.194,Windows,Kano,12.0022,8.5919
+device_0648,user_0470,180.44.227.34,Android,Lagos,6.5244,3.3792
+device_0648,user_0148,195.228.139.157,Android,Benin City,6.3382,5.6258
+device_0649,user_0087,16.73.214.52,Windows,Ibadan,7.3775,3.947
+device_0649,user_1347,13.210.229.4,Windows,Port Harcourt,4.8156,7.0498
+device_0650,user_1918,6.88.198.240,Android,Enugu,6.5247,7.5186
+device_0650,user_0395,205.185.139.225,Android,Kano,12.0022,8.5919
+device_0651,user_0789,172.183.37.95,Windows,Ibadan,7.3775,3.947
+device_0651,user_1427,170.110.200.215,Windows,Enugu,6.5247,7.5186
+device_0652,user_1105,78.209.24.167,iOS,Benin City,6.3382,5.6258
+device_0652,user_1664,156.79.42.139,Windows,Port Harcourt,4.8156,7.0498
+device_0653,user_1309,94.191.217.190,Windows,Abuja,9.0579,7.4951
+device_0653,user_1405,3.208.225.46,Android,Benin City,6.3382,5.6258
+device_0654,user_0864,212.60.182.20,iOS,Abuja,9.0579,7.4951
+device_0654,user_1815,141.172.133.54,Android,Ibadan,7.3775,3.947
+device_0655,user_1293,71.249.121.55,Windows,Benin City,6.3382,5.6258
+device_0655,user_1315,73.102.97.29,iOS,Enugu,6.5247,7.5186
+device_0656,user_1476,209.127.157.116,Windows,Lagos,6.5244,3.3792
+device_0656,user_1738,160.127.80.212,iOS,Kano,12.0022,8.5919
+device_0657,user_0023,140.159.92.2,Android,Kaduna,10.5105,7.4165
+device_0657,user_0955,189.89.20.121,Windows,Benin City,6.3382,5.6258
+device_0658,user_1886,81.168.214.88,iOS,Enugu,6.5247,7.5186
+device_0658,user_0310,155.96.179.181,Windows,Port Harcourt,4.8156,7.0498
+device_0659,user_1484,173.190.87.6,Android,Enugu,6.5247,7.5186
+device_0659,user_1231,8.199.116.106,Android,Kano,12.0022,8.5919
+device_0660,user_1815,167.201.35.65,Android,Abuja,9.0579,7.4951
+device_0660,user_1740,45.128.35.244,Android,Kano,12.0022,8.5919
+device_0661,user_0663,53.179.131.25,Windows,Enugu,6.5247,7.5186
+device_0661,user_0437,14.230.246.207,Windows,Port Harcourt,4.8156,7.0498
+device_0662,user_1561,17.88.65.100,iOS,Enugu,6.5247,7.5186
+device_0662,user_0705,187.246.108.122,Android,Benin City,6.3382,5.6258
+device_0663,user_1359,138.116.193.18,Android,Abuja,9.0579,7.4951
+device_0663,user_0421,141.4.244.143,iOS,Kano,12.0022,8.5919
+device_0664,user_1773,176.197.197.38,iOS,Benin City,6.3382,5.6258
+device_0664,user_0320,186.61.126.60,Android,Abuja,9.0579,7.4951
+device_0665,user_1520,194.34.17.50,Android,Abuja,9.0579,7.4951
+device_0665,user_0586,45.209.233.62,iOS,Enugu,6.5247,7.5186
+device_0666,user_0946,68.213.116.42,Android,Enugu,6.5247,7.5186
+device_0666,user_1186,222.194.86.9,Android,Lagos,6.5244,3.3792
+device_0667,user_1834,223.198.141.226,Windows,Benin City,6.3382,5.6258
+device_0667,user_1564,179.23.122.254,Windows,Abuja,9.0579,7.4951
+device_0668,user_1188,130.118.177.248,iOS,Benin City,6.3382,5.6258
+device_0668,user_0848,119.43.122.87,iOS,Lagos,6.5244,3.3792
+device_0669,user_1721,1.254.112.88,iOS,Enugu,6.5247,7.5186
+device_0669,user_1589,206.145.103.6,Windows,Abuja,9.0579,7.4951
+device_0670,user_1318,48.57.48.204,Windows,Ibadan,7.3775,3.947
+device_0670,user_0041,149.33.211.198,Windows,Port Harcourt,4.8156,7.0498
+device_0671,user_1947,166.253.77.181,Android,Enugu,6.5247,7.5186
+device_0671,user_1308,13.116.214.106,iOS,Port Harcourt,4.8156,7.0498
+device_0672,user_0938,171.153.118.52,iOS,Kano,12.0022,8.5919
+device_0672,user_0386,152.157.133.157,Android,Kaduna,10.5105,7.4165
+device_0673,user_1161,134.135.143.140,Android,Abuja,9.0579,7.4951
+device_0673,user_1210,79.68.165.120,iOS,Enugu,6.5247,7.5186
+device_0674,user_0909,178.134.223.153,iOS,Enugu,6.5247,7.5186
+device_0674,user_0715,145.43.166.164,Android,Kaduna,10.5105,7.4165
+device_0675,user_0430,135.138.1.66,iOS,Benin City,6.3382,5.6258
+device_0675,user_0553,34.157.237.153,Windows,Ibadan,7.3775,3.947
+device_0676,user_1885,154.114.17.128,Windows,Kaduna,10.5105,7.4165
+device_0676,user_1439,152.123.70.171,iOS,Ibadan,7.3775,3.947
+device_0677,user_0799,166.33.100.223,Android,Abuja,9.0579,7.4951
+device_0677,user_0425,142.52.21.169,Android,Kano,12.0022,8.5919
+device_0678,user_1439,168.156.45.138,iOS,Enugu,6.5247,7.5186
+device_0678,user_0025,109.250.152.205,iOS,Enugu,6.5247,7.5186
+device_0679,user_1394,196.124.196.14,iOS,Kaduna,10.5105,7.4165
+device_0679,user_0384,223.194.230.217,Windows,Enugu,6.5247,7.5186
+device_0680,user_0055,120.138.105.109,iOS,Port Harcourt,4.8156,7.0498
+device_0680,user_1276,128.185.38.106,Windows,Benin City,6.3382,5.6258
+device_0681,user_0633,21.126.26.71,iOS,Ibadan,7.3775,3.947
+device_0681,user_0105,206.194.170.50,Android,Benin City,6.3382,5.6258
+device_0682,user_1153,211.170.107.153,iOS,Enugu,6.5247,7.5186
+device_0682,user_0848,16.111.167.229,Windows,Kano,12.0022,8.5919
+device_0683,user_0669,188.12.19.140,Windows,Kaduna,10.5105,7.4165
+device_0683,user_0375,220.0.96.110,iOS,Ibadan,7.3775,3.947
+device_0684,user_0742,124.251.79.100,iOS,Enugu,6.5247,7.5186
+device_0684,user_0966,66.239.55.96,iOS,Enugu,6.5247,7.5186
+device_0685,user_0307,140.154.14.146,Windows,Abuja,9.0579,7.4951
+device_0685,user_0090,218.144.25.198,Windows,Ibadan,7.3775,3.947
+device_0686,user_1416,214.190.188.91,Windows,Port Harcourt,4.8156,7.0498
+device_0686,user_1557,125.50.55.183,Windows,Lagos,6.5244,3.3792
+device_0687,user_0801,211.228.64.73,Windows,Kaduna,10.5105,7.4165
+device_0687,user_0109,181.238.218.67,iOS,Ibadan,7.3775,3.947
+device_0688,user_1584,115.13.0.165,Windows,Kano,12.0022,8.5919
+device_0688,user_1664,203.131.137.11,iOS,Abuja,9.0579,7.4951
+device_0689,user_0584,97.133.228.31,Android,Kaduna,10.5105,7.4165
+device_0689,user_0339,108.31.239.176,Android,Kano,12.0022,8.5919
+device_0690,user_1588,61.26.3.94,Windows,Kano,12.0022,8.5919
+device_0690,user_0978,7.157.60.134,Windows,Port Harcourt,4.8156,7.0498
+device_0691,user_0355,168.207.12.152,iOS,Enugu,6.5247,7.5186
+device_0691,user_1915,215.21.13.54,iOS,Abuja,9.0579,7.4951
+device_0692,user_0167,56.36.192.125,Windows,Kaduna,10.5105,7.4165
+device_0692,user_0556,78.148.160.165,Windows,Enugu,6.5247,7.5186
+device_0693,user_1475,129.117.54.173,Windows,Enugu,6.5247,7.5186
+device_0693,user_0904,180.165.197.149,iOS,Lagos,6.5244,3.3792
+device_0694,user_0104,214.231.85.182,Android,Abuja,9.0579,7.4951
+device_0694,user_0149,167.31.20.248,Windows,Ibadan,7.3775,3.947
+device_0695,user_0145,175.179.189.249,Android,Benin City,6.3382,5.6258
+device_0695,user_0715,173.36.105.71,Windows,Lagos,6.5244,3.3792
+device_0696,user_0873,196.13.239.50,iOS,Enugu,6.5247,7.5186
+device_0696,user_0298,185.115.180.31,Android,Enugu,6.5247,7.5186
+device_0697,user_1190,189.166.6.150,Android,Lagos,6.5244,3.3792
+device_0697,user_1736,38.50.43.155,Android,Kano,12.0022,8.5919
+device_0698,user_0645,50.170.219.195,iOS,Ibadan,7.3775,3.947
+device_0698,user_0722,175.5.187.108,iOS,Benin City,6.3382,5.6258
+device_0699,user_1071,201.134.181.160,Windows,Kaduna,10.5105,7.4165
+device_0699,user_0637,162.254.53.233,iOS,Port Harcourt,4.8156,7.0498
+device_0700,user_0238,167.0.241.168,iOS,Lagos,6.5244,3.3792
+device_0700,user_1030,205.68.151.5,iOS,Abuja,9.0579,7.4951
+device_0701,user_0463,77.244.185.90,Android,Enugu,6.5247,7.5186
+device_0701,user_0452,21.16.171.28,Windows,Abuja,9.0579,7.4951
+device_0702,user_0783,7.161.38.77,iOS,Port Harcourt,4.8156,7.0498
+device_0702,user_0896,195.124.148.136,iOS,Kano,12.0022,8.5919
+device_0703,user_0370,214.159.108.134,Android,Kaduna,10.5105,7.4165
+device_0703,user_1572,33.38.156.140,iOS,Kaduna,10.5105,7.4165
+device_0704,user_0486,197.34.104.198,Android,Kaduna,10.5105,7.4165
+device_0704,user_1234,131.66.77.175,Windows,Kaduna,10.5105,7.4165
+device_0705,user_0164,199.66.21.132,iOS,Kaduna,10.5105,7.4165
+device_0705,user_1148,138.240.100.217,iOS,Abuja,9.0579,7.4951
+device_0706,user_1360,220.9.44.205,Windows,Lagos,6.5244,3.3792
+device_0706,user_0191,60.172.175.155,Android,Abuja,9.0579,7.4951
+device_0707,user_0729,171.77.134.52,Windows,Benin City,6.3382,5.6258
+device_0707,user_0213,130.232.101.135,Windows,Abuja,9.0579,7.4951
+device_0708,user_0573,40.143.107.75,Windows,Port Harcourt,4.8156,7.0498
+device_0708,user_1351,112.104.9.192,Windows,Ibadan,7.3775,3.947
+device_0709,user_0956,41.122.76.181,Windows,Port Harcourt,4.8156,7.0498
+device_0709,user_0380,154.60.144.254,iOS,Port Harcourt,4.8156,7.0498
+device_0710,user_0672,184.22.22.130,iOS,Enugu,6.5247,7.5186
+device_0710,user_1601,206.72.135.46,iOS,Ibadan,7.3775,3.947
+device_0711,user_0797,137.182.253.180,Android,Port Harcourt,4.8156,7.0498
+device_0711,user_0238,216.238.112.179,iOS,Enugu,6.5247,7.5186
+device_0712,user_1555,211.180.123.213,Windows,Lagos,6.5244,3.3792
+device_0712,user_0699,200.242.75.200,iOS,Ibadan,7.3775,3.947
+device_0713,user_1105,213.185.79.242,iOS,Enugu,6.5247,7.5186
+device_0713,user_1386,180.40.227.213,Windows,Lagos,6.5244,3.3792
+device_0714,user_0504,22.234.20.5,Android,Ibadan,7.3775,3.947
+device_0714,user_0201,193.60.69.195,Windows,Kano,12.0022,8.5919
+device_0715,user_0919,174.111.156.175,Windows,Abuja,9.0579,7.4951
+device_0715,user_1527,184.169.105.77,Windows,Abuja,9.0579,7.4951
+device_0716,user_1667,168.82.235.75,iOS,Port Harcourt,4.8156,7.0498
+device_0716,user_0036,172.144.152.145,Android,Benin City,6.3382,5.6258
+device_0717,user_0643,55.132.226.152,Android,Kaduna,10.5105,7.4165
+device_0717,user_1612,219.9.220.249,Windows,Kano,12.0022,8.5919
+device_0718,user_1624,109.77.76.38,Windows,Kaduna,10.5105,7.4165
+device_0718,user_1996,222.195.124.51,Windows,Benin City,6.3382,5.6258
+device_0719,user_1425,215.24.154.74,Windows,Enugu,6.5247,7.5186
+device_0719,user_0764,210.66.51.80,Windows,Enugu,6.5247,7.5186
+device_0720,user_1879,185.111.19.12,iOS,Abuja,9.0579,7.4951
+device_0720,user_0705,196.64.115.119,iOS,Benin City,6.3382,5.6258
+device_0721,user_1199,31.103.27.172,Windows,Port Harcourt,4.8156,7.0498
+device_0721,user_0544,37.179.55.12,Windows,Kano,12.0022,8.5919
+device_0722,user_1593,143.126.217.172,Windows,Abuja,9.0579,7.4951
+device_0722,user_1490,147.1.63.196,iOS,Port Harcourt,4.8156,7.0498
+device_0723,user_1224,145.153.139.254,Android,Abuja,9.0579,7.4951
+device_0723,user_0539,193.191.99.232,Android,Kano,12.0022,8.5919
+device_0724,user_1570,212.22.167.219,iOS,Port Harcourt,4.8156,7.0498
+device_0724,user_1016,199.27.21.86,Windows,Port Harcourt,4.8156,7.0498
+device_0725,user_1660,49.192.240.148,iOS,Enugu,6.5247,7.5186
+device_0725,user_0393,89.218.210.203,Windows,Port Harcourt,4.8156,7.0498
+device_0726,user_0832,218.140.253.91,iOS,Enugu,6.5247,7.5186
+device_0726,user_1065,213.62.229.86,iOS,Port Harcourt,4.8156,7.0498
+device_0727,user_0596,2.185.220.168,Windows,Port Harcourt,4.8156,7.0498
+device_0727,user_0392,221.95.118.58,iOS,Port Harcourt,4.8156,7.0498
+device_0728,user_0699,159.186.109.31,Android,Kano,12.0022,8.5919
+device_0728,user_1646,184.36.55.253,iOS,Port Harcourt,4.8156,7.0498
+device_0729,user_1806,2.156.81.217,Windows,Kaduna,10.5105,7.4165
+device_0729,user_0440,166.152.216.156,iOS,Lagos,6.5244,3.3792
+device_0730,user_1860,112.191.105.148,iOS,Lagos,6.5244,3.3792
+device_0730,user_1640,221.230.13.99,Android,Port Harcourt,4.8156,7.0498
+device_0731,user_1529,61.199.55.228,Windows,Enugu,6.5247,7.5186
+device_0731,user_0917,188.88.248.124,iOS,Kaduna,10.5105,7.4165
+device_0732,user_0319,198.79.93.197,iOS,Kaduna,10.5105,7.4165
+device_0732,user_0552,218.238.122.226,iOS,Kaduna,10.5105,7.4165
+device_0733,user_1238,163.173.203.153,Android,Port Harcourt,4.8156,7.0498
+device_0733,user_1094,188.65.198.148,Android,Lagos,6.5244,3.3792
+device_0734,user_0567,118.71.232.64,Android,Kano,12.0022,8.5919
+device_0734,user_0918,149.33.83.149,Android,Kano,12.0022,8.5919
+device_0735,user_0235,180.69.253.27,Android,Kano,12.0022,8.5919
+device_0735,user_1304,209.161.161.5,Windows,Kaduna,10.5105,7.4165
+device_0736,user_0986,96.217.92.31,Windows,Kaduna,10.5105,7.4165
+device_0736,user_1640,57.54.212.186,Windows,Abuja,9.0579,7.4951
+device_0737,user_1925,216.205.71.96,iOS,Abuja,9.0579,7.4951
+device_0737,user_1910,156.166.117.163,Windows,Benin City,6.3382,5.6258
+device_0738,user_1185,156.217.38.124,Windows,Lagos,6.5244,3.3792
+device_0738,user_1214,129.144.9.190,Windows,Kaduna,10.5105,7.4165
+device_0739,user_1032,120.0.100.239,iOS,Ibadan,7.3775,3.947
+device_0739,user_0059,208.240.120.106,Windows,Abuja,9.0579,7.4951
+device_0740,user_0892,15.100.25.208,iOS,Ibadan,7.3775,3.947
+device_0740,user_1840,213.170.7.186,iOS,Lagos,6.5244,3.3792
+device_0741,user_0224,38.41.56.17,iOS,Kano,12.0022,8.5919
+device_0741,user_1842,130.129.147.116,iOS,Abuja,9.0579,7.4951
+device_0742,user_0699,25.58.95.136,Android,Abuja,9.0579,7.4951
+device_0742,user_0581,162.204.216.251,Windows,Ibadan,7.3775,3.947
+device_0743,user_1828,63.67.89.29,Windows,Benin City,6.3382,5.6258
+device_0743,user_1310,149.130.84.36,Android,Enugu,6.5247,7.5186
+device_0744,user_0993,61.128.157.69,Android,Port Harcourt,4.8156,7.0498
+device_0744,user_0168,21.163.131.160,Android,Ibadan,7.3775,3.947
+device_0745,user_1085,175.23.243.104,Windows,Benin City,6.3382,5.6258
+device_0745,user_1372,171.105.239.229,Windows,Kano,12.0022,8.5919
+device_0746,user_1465,133.253.82.81,iOS,Port Harcourt,4.8156,7.0498
+device_0746,user_0013,104.254.188.121,iOS,Kano,12.0022,8.5919
+device_0747,user_0163,218.10.120.46,Windows,Kano,12.0022,8.5919
+device_0747,user_1443,157.12.169.21,Android,Abuja,9.0579,7.4951
+device_0748,user_0756,183.181.144.141,Android,Enugu,6.5247,7.5186
+device_0748,user_1870,61.130.11.184,Windows,Kano,12.0022,8.5919
+device_0749,user_1543,180.119.221.4,Windows,Port Harcourt,4.8156,7.0498
+device_0749,user_1689,183.28.218.206,Android,Port Harcourt,4.8156,7.0498
+device_0750,user_1571,219.74.60.38,Windows,Port Harcourt,4.8156,7.0498
+device_0750,user_1583,123.247.245.227,Android,Benin City,6.3382,5.6258
+device_0751,user_1620,191.200.95.211,iOS,Enugu,6.5247,7.5186
+device_0751,user_1051,201.151.19.34,Windows,Port Harcourt,4.8156,7.0498
+device_0752,user_1731,165.67.234.81,Windows,Kano,12.0022,8.5919
+device_0752,user_0445,175.167.149.149,iOS,Enugu,6.5247,7.5186
+device_0753,user_1231,133.41.116.92,Android,Kaduna,10.5105,7.4165
+device_0753,user_1493,152.185.120.232,iOS,Abuja,9.0579,7.4951
+device_0754,user_0715,145.3.146.154,Windows,Kano,12.0022,8.5919
+device_0754,user_0975,203.237.8.121,iOS,Benin City,6.3382,5.6258
+device_0755,user_0818,62.140.204.193,iOS,Kaduna,10.5105,7.4165
+device_0755,user_0103,214.52.246.9,Windows,Lagos,6.5244,3.3792
+device_0756,user_0741,213.156.196.126,Windows,Abuja,9.0579,7.4951
+device_0756,user_0425,76.130.39.35,Windows,Kaduna,10.5105,7.4165
+device_0757,user_1124,138.66.35.163,Android,Benin City,6.3382,5.6258
+device_0757,user_1564,191.40.126.223,Android,Enugu,6.5247,7.5186
+device_0758,user_0638,126.31.49.203,Android,Enugu,6.5247,7.5186
+device_0758,user_0849,148.159.114.161,iOS,Kaduna,10.5105,7.4165
+device_0759,user_1545,95.156.174.119,iOS,Benin City,6.3382,5.6258
+device_0759,user_1129,154.89.92.67,Windows,Benin City,6.3382,5.6258
+device_0760,user_1702,35.163.16.244,Windows,Port Harcourt,4.8156,7.0498
+device_0760,user_0768,3.109.130.90,iOS,Kaduna,10.5105,7.4165
+device_0761,user_1830,86.35.127.178,Android,Lagos,6.5244,3.3792
+device_0761,user_0276,68.200.183.85,Windows,Abuja,9.0579,7.4951
+device_0762,user_1088,222.246.79.126,Android,Kaduna,10.5105,7.4165
+device_0762,user_1806,41.115.150.130,Android,Abuja,9.0579,7.4951
+device_0763,user_0899,133.131.34.36,iOS,Kaduna,10.5105,7.4165
+device_0763,user_0187,138.199.116.248,iOS,Lagos,6.5244,3.3792
+device_0764,user_1340,201.1.1.27,Windows,Ibadan,7.3775,3.947
+device_0764,user_1939,219.58.128.178,Windows,Port Harcourt,4.8156,7.0498
+device_0765,user_1161,207.248.30.140,Android,Kano,12.0022,8.5919
+device_0765,user_1366,191.247.248.138,Android,Kano,12.0022,8.5919
+device_0766,user_0104,163.40.25.237,iOS,Benin City,6.3382,5.6258
+device_0766,user_0545,203.236.254.193,iOS,Abuja,9.0579,7.4951
+device_0767,user_0379,50.21.197.136,Android,Port Harcourt,4.8156,7.0498
+device_0767,user_0109,41.157.48.222,Windows,Enugu,6.5247,7.5186
+device_0768,user_1967,200.49.33.41,Windows,Kano,12.0022,8.5919
+device_0768,user_0544,124.244.116.183,iOS,Ibadan,7.3775,3.947
+device_0769,user_0353,214.169.230.240,Windows,Abuja,9.0579,7.4951
+device_0769,user_0742,150.214.36.30,Android,Abuja,9.0579,7.4951
+device_0770,user_0316,154.243.119.163,iOS,Ibadan,7.3775,3.947
+device_0770,user_1289,96.135.0.37,Android,Abuja,9.0579,7.4951
+device_0771,user_1717,156.87.31.212,Windows,Ibadan,7.3775,3.947
+device_0771,user_1875,218.171.39.34,Android,Kaduna,10.5105,7.4165
+device_0772,user_1088,213.1.38.199,Windows,Lagos,6.5244,3.3792
+device_0772,user_0332,172.111.170.23,Android,Benin City,6.3382,5.6258
+device_0773,user_1536,221.227.56.244,Windows,Enugu,6.5247,7.5186
+device_0773,user_1156,28.106.220.165,iOS,Port Harcourt,4.8156,7.0498
+device_0774,user_0591,146.237.144.45,Android,Abuja,9.0579,7.4951
+device_0774,user_0782,22.99.115.234,Android,Enugu,6.5247,7.5186
+device_0775,user_1776,4.134.204.143,Android,Abuja,9.0579,7.4951
+device_0775,user_0539,174.12.192.211,iOS,Benin City,6.3382,5.6258
+device_0776,user_0734,186.75.215.56,Android,Kano,12.0022,8.5919
+device_0776,user_1558,7.68.185.191,Android,Enugu,6.5247,7.5186
+device_0777,user_1519,170.145.52.114,Android,Port Harcourt,4.8156,7.0498
+device_0777,user_0620,182.180.195.88,Windows,Lagos,6.5244,3.3792
+device_0778,user_0618,63.112.75.13,iOS,Port Harcourt,4.8156,7.0498
+device_0778,user_1680,202.245.176.57,Windows,Benin City,6.3382,5.6258
+device_0779,user_1392,221.12.128.68,Windows,Ibadan,7.3775,3.947
+device_0779,user_1889,16.127.81.118,iOS,Port Harcourt,4.8156,7.0498
+device_0780,user_0908,196.33.153.191,Android,Kaduna,10.5105,7.4165
+device_0780,user_1933,198.146.228.238,Android,Abuja,9.0579,7.4951
+device_0781,user_1674,197.151.193.178,Android,Port Harcourt,4.8156,7.0498
+device_0781,user_1819,199.77.78.79,iOS,Enugu,6.5247,7.5186
+device_0782,user_1833,40.202.187.158,iOS,Enugu,6.5247,7.5186
+device_0782,user_0991,141.164.85.203,Android,Port Harcourt,4.8156,7.0498
+device_0783,user_0098,199.146.107.157,Windows,Kano,12.0022,8.5919
+device_0783,user_0316,203.156.166.116,Android,Abuja,9.0579,7.4951
+device_0784,user_0122,56.10.205.25,Windows,Kano,12.0022,8.5919
+device_0784,user_1343,219.184.215.141,Windows,Lagos,6.5244,3.3792
+device_0785,user_0798,142.99.155.122,Android,Kano,12.0022,8.5919
+device_0785,user_1616,149.156.212.146,Windows,Ibadan,7.3775,3.947
+device_0786,user_1518,200.135.52.117,iOS,Enugu,6.5247,7.5186
+device_0786,user_0456,135.191.52.33,Android,Lagos,6.5244,3.3792
+device_0787,user_0521,93.138.92.85,iOS,Kaduna,10.5105,7.4165
+device_0787,user_0519,198.82.97.176,Android,Abuja,9.0579,7.4951
+device_0788,user_0916,85.147.76.235,Windows,Kaduna,10.5105,7.4165
+device_0788,user_0716,41.20.208.157,Windows,Abuja,9.0579,7.4951
+device_0789,user_0314,53.114.64.175,iOS,Lagos,6.5244,3.3792
+device_0789,user_1969,132.122.235.136,Android,Benin City,6.3382,5.6258
+device_0790,user_0708,152.162.84.33,Windows,Enugu,6.5247,7.5186
+device_0790,user_0709,171.7.170.215,iOS,Enugu,6.5247,7.5186
+device_0791,user_1565,54.13.106.209,iOS,Port Harcourt,4.8156,7.0498
+device_0791,user_1502,196.238.18.29,Android,Abuja,9.0579,7.4951
+device_0792,user_1936,129.59.6.120,Android,Abuja,9.0579,7.4951
+device_0792,user_1994,192.29.11.228,Android,Kano,12.0022,8.5919
+device_0793,user_1043,11.36.118.161,Android,Lagos,6.5244,3.3792
+device_0793,user_0559,203.47.7.175,Windows,Enugu,6.5247,7.5186
+device_0794,user_0968,194.204.66.33,Windows,Kano,12.0022,8.5919
+device_0794,user_1153,194.83.233.36,iOS,Enugu,6.5247,7.5186
+device_0795,user_1316,188.227.251.58,Android,Enugu,6.5247,7.5186
+device_0795,user_1920,216.104.104.90,iOS,Port Harcourt,4.8156,7.0498
+device_0796,user_1155,24.123.76.82,iOS,Abuja,9.0579,7.4951
+device_0796,user_0355,209.70.47.17,Windows,Abuja,9.0579,7.4951
+device_0797,user_1077,198.181.142.159,Android,Ibadan,7.3775,3.947
+device_0797,user_0889,184.137.213.200,iOS,Benin City,6.3382,5.6258
+device_0798,user_0792,25.247.26.39,iOS,Abuja,9.0579,7.4951
+device_0798,user_1410,125.60.34.58,Windows,Enugu,6.5247,7.5186
+device_0799,user_0264,174.61.130.227,Android,Ibadan,7.3775,3.947
+device_0799,user_0981,46.44.16.217,Android,Ibadan,7.3775,3.947
+device_0800,user_1238,170.12.218.70,Android,Enugu,6.5247,7.5186
+device_0800,user_1483,191.249.255.68,Windows,Kaduna,10.5105,7.4165
+device_0801,user_1481,128.157.93.208,iOS,Lagos,6.5244,3.3792
+device_0801,user_0801,101.99.229.179,Android,Port Harcourt,4.8156,7.0498
+device_0802,user_0042,107.100.119.241,Windows,Lagos,6.5244,3.3792
+device_0802,user_1609,201.56.203.87,Windows,Port Harcourt,4.8156,7.0498
+device_0803,user_0861,37.186.66.203,Android,Lagos,6.5244,3.3792
+device_0803,user_1301,195.225.55.232,iOS,Kaduna,10.5105,7.4165
+device_0804,user_1861,154.129.99.79,Android,Kano,12.0022,8.5919
+device_0804,user_1777,186.157.174.144,Android,Benin City,6.3382,5.6258
+device_0805,user_1153,201.100.50.75,Windows,Kano,12.0022,8.5919
+device_0805,user_0349,151.195.181.167,Android,Abuja,9.0579,7.4951
+device_0806,user_1729,37.159.93.67,iOS,Benin City,6.3382,5.6258
+device_0806,user_1567,88.112.42.83,Windows,Kano,12.0022,8.5919
+device_0807,user_1129,202.242.105.48,iOS,Abuja,9.0579,7.4951
+device_0807,user_0911,202.61.84.43,iOS,Abuja,9.0579,7.4951
+device_0808,user_1739,202.146.77.84,Windows,Kaduna,10.5105,7.4165
+device_0808,user_0000,118.209.71.104,Android,Benin City,6.3382,5.6258
+device_0809,user_1780,198.210.3.68,Windows,Kaduna,10.5105,7.4165
+device_0809,user_0583,168.173.140.135,iOS,Port Harcourt,4.8156,7.0498
+device_0810,user_0431,210.37.141.47,iOS,Port Harcourt,4.8156,7.0498
+device_0810,user_1329,214.47.122.157,Windows,Abuja,9.0579,7.4951
+device_0811,user_1932,212.73.206.3,Android,Abuja,9.0579,7.4951
+device_0811,user_1550,18.28.100.171,Android,Lagos,6.5244,3.3792
+device_0812,user_0052,90.211.23.124,Android,Lagos,6.5244,3.3792
+device_0812,user_0939,51.12.152.90,iOS,Lagos,6.5244,3.3792
+device_0813,user_0519,200.246.29.164,iOS,Benin City,6.3382,5.6258
+device_0813,user_1353,126.247.209.62,Android,Port Harcourt,4.8156,7.0498
+device_0814,user_1581,197.83.252.222,Windows,Lagos,6.5244,3.3792
+device_0814,user_1348,218.231.149.191,Android,Enugu,6.5247,7.5186
+device_0815,user_1137,223.152.27.54,Android,Benin City,6.3382,5.6258
+device_0815,user_0146,178.74.57.98,Windows,Enugu,6.5247,7.5186
+device_0816,user_1189,144.99.108.111,iOS,Benin City,6.3382,5.6258
+device_0816,user_1402,190.37.135.92,Windows,Abuja,9.0579,7.4951
+device_0817,user_1162,133.63.189.182,Android,Benin City,6.3382,5.6258
+device_0817,user_0628,53.18.83.55,Android,Lagos,6.5244,3.3792
+device_0818,user_0298,211.137.23.132,Windows,Ibadan,7.3775,3.947
+device_0818,user_1299,4.28.66.179,iOS,Lagos,6.5244,3.3792
+device_0819,user_1939,3.163.46.117,iOS,Abuja,9.0579,7.4951
+device_0819,user_0788,29.201.5.174,iOS,Kano,12.0022,8.5919
+device_0820,user_0849,169.154.247.21,Android,Benin City,6.3382,5.6258
+device_0820,user_1848,213.54.98.47,Android,Kaduna,10.5105,7.4165
+device_0821,user_0177,203.238.162.189,Android,Benin City,6.3382,5.6258
+device_0821,user_0841,202.78.167.54,Windows,Kano,12.0022,8.5919
+device_0822,user_1377,214.86.52.103,Windows,Kano,12.0022,8.5919
+device_0822,user_1177,209.71.139.253,iOS,Ibadan,7.3775,3.947
+device_0823,user_1949,138.200.41.115,Windows,Benin City,6.3382,5.6258
+device_0823,user_1224,140.157.237.122,Android,Kaduna,10.5105,7.4165
+device_0824,user_0877,217.127.102.180,Android,Ibadan,7.3775,3.947
+device_0824,user_1138,80.180.87.243,iOS,Lagos,6.5244,3.3792
+device_0825,user_1694,159.5.92.18,Android,Lagos,6.5244,3.3792
+device_0825,user_1577,8.132.172.133,Windows,Benin City,6.3382,5.6258
+device_0826,user_0758,128.141.189.58,iOS,Lagos,6.5244,3.3792
+device_0826,user_1091,220.249.176.221,Windows,Lagos,6.5244,3.3792
+device_0827,user_1468,179.72.88.125,Windows,Enugu,6.5247,7.5186
+device_0827,user_0444,208.176.224.170,Android,Kano,12.0022,8.5919
+device_0828,user_1349,141.182.138.162,Windows,Ibadan,7.3775,3.947
+device_0828,user_1869,136.134.148.204,iOS,Ibadan,7.3775,3.947
+device_0829,user_0707,221.180.246.117,Android,Kaduna,10.5105,7.4165
+device_0829,user_0601,29.202.180.132,Windows,Port Harcourt,4.8156,7.0498
+device_0830,user_1646,175.242.53.216,Android,Kano,12.0022,8.5919
+device_0830,user_1903,120.62.241.112,Android,Lagos,6.5244,3.3792
+device_0831,user_1382,25.176.109.182,Windows,Enugu,6.5247,7.5186
+device_0831,user_0144,199.183.14.218,iOS,Benin City,6.3382,5.6258
+device_0832,user_0274,208.210.184.130,Windows,Abuja,9.0579,7.4951
+device_0832,user_0508,200.207.118.248,Windows,Abuja,9.0579,7.4951
+device_0833,user_1202,64.14.92.150,Windows,Port Harcourt,4.8156,7.0498
+device_0833,user_0752,222.215.27.174,Android,Enugu,6.5247,7.5186
+device_0834,user_1861,181.9.141.65,iOS,Lagos,6.5244,3.3792
+device_0834,user_1854,82.129.3.20,Android,Port Harcourt,4.8156,7.0498
+device_0835,user_0476,138.58.16.218,iOS,Kano,12.0022,8.5919
+device_0835,user_1866,149.128.196.157,iOS,Benin City,6.3382,5.6258
+device_0836,user_1999,137.232.64.129,iOS,Benin City,6.3382,5.6258
+device_0836,user_1437,216.50.106.119,iOS,Kaduna,10.5105,7.4165
+device_0837,user_1176,1.99.196.139,Android,Ibadan,7.3775,3.947
+device_0837,user_1127,140.22.220.88,Android,Ibadan,7.3775,3.947
+device_0838,user_1098,167.119.227.32,Android,Abuja,9.0579,7.4951
+device_0838,user_1151,138.104.191.76,Android,Abuja,9.0579,7.4951
+device_0839,user_1734,222.176.145.132,iOS,Kaduna,10.5105,7.4165
+device_0839,user_0665,152.182.56.30,iOS,Benin City,6.3382,5.6258
+device_0840,user_0567,163.132.214.36,Windows,Abuja,9.0579,7.4951
+device_0840,user_1813,204.112.243.2,Android,Benin City,6.3382,5.6258
+device_0841,user_1368,104.175.168.145,iOS,Kaduna,10.5105,7.4165
+device_0841,user_0530,77.237.102.107,iOS,Kaduna,10.5105,7.4165
+device_0842,user_0158,156.234.98.119,Android,Abuja,9.0579,7.4951
+device_0842,user_1561,143.165.146.135,Windows,Port Harcourt,4.8156,7.0498
+device_0843,user_1449,200.118.104.91,Windows,Kano,12.0022,8.5919
+device_0843,user_0680,128.237.93.220,Android,Lagos,6.5244,3.3792
+device_0844,user_0022,58.113.150.174,Android,Benin City,6.3382,5.6258
+device_0844,user_1070,166.228.164.106,Windows,Abuja,9.0579,7.4951
+device_0845,user_0524,185.209.124.156,iOS,Ibadan,7.3775,3.947
+device_0845,user_0728,137.60.154.138,Windows,Enugu,6.5247,7.5186
+device_0846,user_1857,32.120.16.100,Windows,Lagos,6.5244,3.3792
+device_0846,user_1729,206.195.14.143,iOS,Kano,12.0022,8.5919
+device_0847,user_0143,40.85.29.238,Android,Port Harcourt,4.8156,7.0498
+device_0847,user_1608,177.245.239.150,iOS,Enugu,6.5247,7.5186
+device_0848,user_0667,184.68.221.62,Android,Ibadan,7.3775,3.947
+device_0848,user_1612,158.255.154.135,Android,Kaduna,10.5105,7.4165
+device_0849,user_1442,210.91.67.221,Android,Port Harcourt,4.8156,7.0498
+device_0849,user_0680,132.100.219.72,Android,Lagos,6.5244,3.3792
+device_0850,user_0972,213.252.35.28,Android,Ibadan,7.3775,3.947
+device_0850,user_0798,19.97.209.178,iOS,Ibadan,7.3775,3.947
+device_0851,user_0084,138.196.106.13,Windows,Benin City,6.3382,5.6258
+device_0851,user_0415,168.212.76.142,Windows,Abuja,9.0579,7.4951
+device_0852,user_0693,217.193.146.121,Android,Kano,12.0022,8.5919
+device_0852,user_0481,3.41.234.13,Android,Lagos,6.5244,3.3792
+device_0853,user_0455,187.15.234.90,Windows,Ibadan,7.3775,3.947
+device_0853,user_0826,70.16.56.18,Android,Kaduna,10.5105,7.4165
+device_0854,user_0296,199.174.110.39,iOS,Abuja,9.0579,7.4951
+device_0854,user_1135,42.187.198.12,Android,Abuja,9.0579,7.4951
+device_0855,user_1985,211.156.8.100,Android,Kaduna,10.5105,7.4165
+device_0855,user_1253,137.186.45.17,Windows,Port Harcourt,4.8156,7.0498
+device_0856,user_1119,13.164.241.246,Windows,Enugu,6.5247,7.5186
+device_0856,user_0949,35.74.58.101,iOS,Enugu,6.5247,7.5186
+device_0857,user_0679,145.171.68.204,iOS,Lagos,6.5244,3.3792
+device_0857,user_0377,23.179.191.95,Android,Enugu,6.5247,7.5186
+device_0858,user_1179,202.137.82.91,Android,Benin City,6.3382,5.6258
+device_0858,user_0420,118.170.20.107,iOS,Port Harcourt,4.8156,7.0498
+device_0859,user_0104,116.227.83.86,iOS,Kano,12.0022,8.5919
+device_0859,user_1728,208.21.6.152,Android,Port Harcourt,4.8156,7.0498
+device_0860,user_0329,76.68.139.141,Windows,Ibadan,7.3775,3.947
+device_0860,user_0438,199.62.150.61,iOS,Kano,12.0022,8.5919
+device_0861,user_1155,23.230.250.38,Windows,Enugu,6.5247,7.5186
+device_0861,user_1890,85.61.129.74,Android,Kaduna,10.5105,7.4165
+device_0862,user_0381,151.178.22.122,iOS,Abuja,9.0579,7.4951
+device_0862,user_0137,32.113.71.239,Android,Enugu,6.5247,7.5186
+device_0863,user_0942,197.194.78.62,Android,Enugu,6.5247,7.5186
+device_0863,user_0842,142.148.84.136,Windows,Ibadan,7.3775,3.947
+device_0864,user_0269,207.105.227.9,iOS,Lagos,6.5244,3.3792
+device_0864,user_1573,152.116.135.133,iOS,Benin City,6.3382,5.6258
+device_0865,user_0395,214.36.70.42,iOS,Kaduna,10.5105,7.4165
+device_0865,user_1580,148.234.215.211,iOS,Benin City,6.3382,5.6258
+device_0866,user_0912,115.241.163.134,Android,Kano,12.0022,8.5919
+device_0866,user_0463,118.238.253.69,iOS,Lagos,6.5244,3.3792
+device_0867,user_1698,169.168.156.190,Android,Ibadan,7.3775,3.947
+device_0867,user_0449,219.28.14.43,Android,Kano,12.0022,8.5919
+device_0868,user_1354,210.253.198.113,Windows,Kaduna,10.5105,7.4165
+device_0868,user_1276,200.90.52.37,Windows,Benin City,6.3382,5.6258
+device_0869,user_1704,47.201.128.30,Android,Ibadan,7.3775,3.947
+device_0869,user_1986,94.105.86.13,Android,Abuja,9.0579,7.4951
+device_0870,user_1308,27.56.103.233,iOS,Ibadan,7.3775,3.947
+device_0870,user_1297,135.17.36.24,Android,Lagos,6.5244,3.3792
+device_0871,user_0019,220.238.249.110,iOS,Enugu,6.5247,7.5186
+device_0871,user_0238,213.196.41.84,Android,Port Harcourt,4.8156,7.0498
+device_0872,user_1293,222.54.203.219,Windows,Ibadan,7.3775,3.947
+device_0872,user_0417,16.233.116.161,Windows,Benin City,6.3382,5.6258
+device_0873,user_1968,156.253.91.208,Windows,Benin City,6.3382,5.6258
+device_0873,user_1333,201.195.94.124,Windows,Lagos,6.5244,3.3792
+device_0874,user_1054,214.6.214.36,Windows,Benin City,6.3382,5.6258
+device_0874,user_1849,201.205.5.11,Windows,Port Harcourt,4.8156,7.0498
+device_0875,user_1127,132.3.190.245,iOS,Ibadan,7.3775,3.947
+device_0875,user_1705,209.156.95.181,Android,Kano,12.0022,8.5919
+device_0876,user_0185,58.236.77.207,Android,Kaduna,10.5105,7.4165
+device_0876,user_1151,130.136.252.118,Android,Abuja,9.0579,7.4951
+device_0877,user_1233,96.43.234.29,Windows,Ibadan,7.3775,3.947
+device_0877,user_1437,134.1.199.68,Android,Ibadan,7.3775,3.947
+device_0878,user_1304,162.135.159.245,Android,Kaduna,10.5105,7.4165
+device_0878,user_1982,194.121.18.43,Windows,Benin City,6.3382,5.6258
+device_0879,user_0252,165.76.7.31,Android,Ibadan,7.3775,3.947
+device_0879,user_0018,146.255.152.180,Windows,Benin City,6.3382,5.6258
+device_0880,user_0711,200.45.150.99,iOS,Port Harcourt,4.8156,7.0498
+device_0880,user_1755,162.232.255.165,Android,Lagos,6.5244,3.3792
+device_0881,user_1159,180.126.107.22,Windows,Port Harcourt,4.8156,7.0498
+device_0881,user_0222,86.119.82.197,Android,Port Harcourt,4.8156,7.0498
+device_0882,user_0002,212.205.102.218,Android,Benin City,6.3382,5.6258
+device_0882,user_1986,76.14.241.98,Windows,Benin City,6.3382,5.6258
+device_0883,user_1259,81.114.17.111,Windows,Enugu,6.5247,7.5186
+device_0883,user_0853,200.117.50.18,iOS,Abuja,9.0579,7.4951
+device_0884,user_1488,189.238.182.181,iOS,Kano,12.0022,8.5919
+device_0884,user_0227,211.236.203.202,Android,Port Harcourt,4.8156,7.0498
+device_0885,user_0912,219.214.30.121,Windows,Enugu,6.5247,7.5186
+device_0885,user_1677,54.233.238.192,Windows,Kaduna,10.5105,7.4165
+device_0886,user_0498,193.197.148.77,Android,Benin City,6.3382,5.6258
+device_0886,user_0520,207.130.86.122,Android,Benin City,6.3382,5.6258
+device_0887,user_0701,160.210.223.205,iOS,Port Harcourt,4.8156,7.0498
+device_0887,user_1885,198.66.155.144,Windows,Kano,12.0022,8.5919
+device_0888,user_0916,7.81.134.225,Android,Kano,12.0022,8.5919
+device_0888,user_1995,122.186.32.64,Windows,Port Harcourt,4.8156,7.0498
+device_0889,user_1700,139.103.38.128,Windows,Lagos,6.5244,3.3792
+device_0889,user_1162,131.152.59.73,Windows,Enugu,6.5247,7.5186
+device_0890,user_1299,141.115.44.79,Android,Lagos,6.5244,3.3792
+device_0890,user_0290,128.162.118.218,Windows,Benin City,6.3382,5.6258
+device_0891,user_1076,118.192.137.80,Windows,Ibadan,7.3775,3.947
+device_0891,user_1710,187.20.223.187,iOS,Abuja,9.0579,7.4951
+device_0892,user_1133,204.84.152.252,iOS,Port Harcourt,4.8156,7.0498
+device_0892,user_0714,162.181.214.99,Android,Abuja,9.0579,7.4951
+device_0893,user_0947,94.158.159.104,iOS,Benin City,6.3382,5.6258
+device_0893,user_0647,66.139.125.186,Windows,Port Harcourt,4.8156,7.0498
+device_0894,user_1027,209.131.2.18,Windows,Abuja,9.0579,7.4951
+device_0894,user_1690,58.80.5.78,iOS,Benin City,6.3382,5.6258
+device_0895,user_0683,189.253.3.128,iOS,Lagos,6.5244,3.3792
+device_0895,user_1959,77.30.63.191,Android,Ibadan,7.3775,3.947
+device_0896,user_0869,28.210.35.179,iOS,Abuja,9.0579,7.4951
+device_0896,user_1070,61.112.183.142,Android,Kano,12.0022,8.5919
+device_0897,user_0093,117.246.99.88,Android,Lagos,6.5244,3.3792
+device_0897,user_0939,33.119.197.108,iOS,Enugu,6.5247,7.5186
+device_0898,user_0559,198.142.109.248,Android,Enugu,6.5247,7.5186
+device_0898,user_1775,216.159.116.49,iOS,Enugu,6.5247,7.5186
+device_0899,user_1882,11.56.8.16,iOS,Enugu,6.5247,7.5186
+device_0899,user_0212,89.143.196.172,Android,Enugu,6.5247,7.5186
+device_0900,user_0435,67.182.123.153,Windows,Kaduna,10.5105,7.4165
+device_0900,user_0851,125.158.29.62,Android,Ibadan,7.3775,3.947
+device_0901,user_0507,199.241.90.45,Android,Kaduna,10.5105,7.4165
+device_0901,user_0835,6.9.200.55,iOS,Lagos,6.5244,3.3792
+device_0902,user_0650,178.41.225.171,iOS,Lagos,6.5244,3.3792
+device_0902,user_0204,199.14.3.147,Android,Kano,12.0022,8.5919
+device_0903,user_0380,137.109.168.172,iOS,Abuja,9.0579,7.4951
+device_0903,user_1096,219.103.255.198,iOS,Port Harcourt,4.8156,7.0498
+device_0904,user_1539,67.108.95.61,Windows,Port Harcourt,4.8156,7.0498
+device_0904,user_1099,171.13.57.217,Windows,Abuja,9.0579,7.4951
+device_0905,user_1864,94.65.35.155,iOS,Abuja,9.0579,7.4951
+device_0905,user_0076,49.255.85.201,Windows,Kaduna,10.5105,7.4165
+device_0906,user_0815,164.31.4.77,iOS,Lagos,6.5244,3.3792
+device_0906,user_0767,189.230.230.18,Windows,Port Harcourt,4.8156,7.0498
+device_0907,user_0409,166.111.91.65,Android,Enugu,6.5247,7.5186
+device_0907,user_1637,219.248.12.116,Android,Lagos,6.5244,3.3792
+device_0908,user_0105,55.83.3.241,Android,Benin City,6.3382,5.6258
+device_0908,user_1868,148.63.61.100,iOS,Ibadan,7.3775,3.947
+device_0909,user_0550,179.220.172.138,Windows,Kano,12.0022,8.5919
+device_0909,user_1499,156.42.205.139,iOS,Kano,12.0022,8.5919
+device_0910,user_0825,216.50.234.30,Android,Ibadan,7.3775,3.947
+device_0910,user_1298,210.206.80.70,iOS,Lagos,6.5244,3.3792
+device_0911,user_0087,169.164.108.167,Android,Kaduna,10.5105,7.4165
+device_0911,user_1746,196.151.211.113,iOS,Lagos,6.5244,3.3792
+device_0912,user_0880,194.198.163.98,iOS,Lagos,6.5244,3.3792
+device_0912,user_1100,160.93.73.236,iOS,Abuja,9.0579,7.4951
+device_0913,user_1100,199.105.212.3,Android,Kaduna,10.5105,7.4165
+device_0913,user_1465,211.190.150.0,Android,Abuja,9.0579,7.4951
+device_0914,user_0539,174.177.150.86,Android,Ibadan,7.3775,3.947
+device_0914,user_0244,117.25.180.133,Android,Kano,12.0022,8.5919
+device_0915,user_0577,45.243.210.171,Android,Kaduna,10.5105,7.4165
+device_0915,user_1801,209.152.210.77,iOS,Kano,12.0022,8.5919
+device_0916,user_1405,193.72.200.215,iOS,Kaduna,10.5105,7.4165
+device_0916,user_0981,153.65.133.165,Android,Kano,12.0022,8.5919
+device_0917,user_0716,129.214.7.169,Android,Enugu,6.5247,7.5186
+device_0917,user_1593,221.164.97.165,iOS,Benin City,6.3382,5.6258
+device_0918,user_1736,80.161.231.148,Android,Benin City,6.3382,5.6258
+device_0918,user_1760,64.168.234.214,Android,Kaduna,10.5105,7.4165
+device_0919,user_0141,2.219.119.97,iOS,Kano,12.0022,8.5919
+device_0919,user_0892,192.5.13.7,iOS,Kaduna,10.5105,7.4165
+device_0920,user_1391,171.1.171.72,iOS,Ibadan,7.3775,3.947
+device_0920,user_1107,26.26.50.224,Android,Lagos,6.5244,3.3792
+device_0921,user_1166,105.41.166.250,Android,Abuja,9.0579,7.4951
+device_0921,user_0351,192.169.92.249,Windows,Benin City,6.3382,5.6258
+device_0922,user_0544,197.13.151.39,Windows,Enugu,6.5247,7.5186
+device_0922,user_0912,197.157.137.205,Windows,Ibadan,7.3775,3.947
+device_0923,user_0151,167.204.85.19,iOS,Lagos,6.5244,3.3792
+device_0923,user_1181,29.12.57.45,Windows,Enugu,6.5247,7.5186
+device_0924,user_1469,210.122.191.248,Windows,Kaduna,10.5105,7.4165
+device_0924,user_0652,196.212.222.168,iOS,Ibadan,7.3775,3.947
+device_0925,user_0957,157.55.68.73,Android,Kano,12.0022,8.5919
+device_0925,user_0762,125.191.75.152,Windows,Enugu,6.5247,7.5186
+device_0926,user_1326,209.21.91.66,Windows,Lagos,6.5244,3.3792
+device_0926,user_0623,158.48.121.242,Android,Port Harcourt,4.8156,7.0498
+device_0927,user_0655,174.215.75.151,Android,Kaduna,10.5105,7.4165
+device_0927,user_0449,68.192.192.126,Android,Port Harcourt,4.8156,7.0498
+device_0928,user_0720,222.229.115.253,Android,Ibadan,7.3775,3.947
+device_0928,user_1247,15.26.199.63,iOS,Lagos,6.5244,3.3792
+device_0929,user_0042,211.228.90.67,Windows,Abuja,9.0579,7.4951
+device_0929,user_0263,211.196.217.144,Android,Enugu,6.5247,7.5186
+device_0930,user_1779,154.150.193.142,Windows,Port Harcourt,4.8156,7.0498
+device_0930,user_1026,33.136.85.215,iOS,Kano,12.0022,8.5919
+device_0931,user_1660,82.15.159.116,Android,Abuja,9.0579,7.4951
+device_0931,user_1291,173.114.234.206,Windows,Enugu,6.5247,7.5186
+device_0932,user_0595,182.55.162.151,Windows,Enugu,6.5247,7.5186
+device_0932,user_1039,170.78.151.57,iOS,Benin City,6.3382,5.6258
+device_0933,user_1357,215.150.154.97,Android,Kaduna,10.5105,7.4165
+device_0933,user_1487,67.148.247.102,Android,Enugu,6.5247,7.5186
+device_0934,user_1082,83.83.96.220,Android,Enugu,6.5247,7.5186
+device_0934,user_1012,222.157.235.27,Windows,Port Harcourt,4.8156,7.0498
+device_0935,user_0176,220.26.166.109,Android,Abuja,9.0579,7.4951
+device_0935,user_0062,64.77.81.187,iOS,Abuja,9.0579,7.4951
+device_0936,user_0957,179.91.145.101,iOS,Benin City,6.3382,5.6258
+device_0936,user_1002,217.215.231.99,iOS,Kano,12.0022,8.5919
+device_0937,user_0560,31.189.18.165,Windows,Kaduna,10.5105,7.4165
+device_0937,user_1330,156.214.202.246,Android,Kaduna,10.5105,7.4165
+device_0938,user_1269,167.2.165.200,iOS,Port Harcourt,4.8156,7.0498
+device_0938,user_1312,159.28.168.33,Android,Enugu,6.5247,7.5186
+device_0939,user_1821,215.201.103.174,Android,Enugu,6.5247,7.5186
+device_0939,user_0954,203.57.51.127,iOS,Enugu,6.5247,7.5186
+device_0940,user_1355,166.81.219.156,Android,Ibadan,7.3775,3.947
+device_0940,user_1550,219.14.165.207,iOS,Kaduna,10.5105,7.4165
+device_0941,user_0849,63.24.227.131,Android,Benin City,6.3382,5.6258
+device_0941,user_1278,221.100.193.62,iOS,Benin City,6.3382,5.6258
+device_0942,user_0603,206.189.39.27,iOS,Kano,12.0022,8.5919
+device_0942,user_1533,176.151.93.132,Windows,Kaduna,10.5105,7.4165
+device_0943,user_1814,153.84.243.89,Android,Abuja,9.0579,7.4951
+device_0943,user_1741,106.226.216.62,iOS,Port Harcourt,4.8156,7.0498
+device_0944,user_0605,221.90.247.92,iOS,Kaduna,10.5105,7.4165
+device_0944,user_1760,58.156.180.34,Windows,Kano,12.0022,8.5919
+device_0945,user_1836,217.137.247.62,Windows,Enugu,6.5247,7.5186
+device_0945,user_0829,139.116.85.228,Android,Abuja,9.0579,7.4951
+device_0946,user_1486,192.6.85.30,Android,Kaduna,10.5105,7.4165
+device_0946,user_1222,8.216.189.243,Windows,Enugu,6.5247,7.5186
+device_0947,user_1294,185.139.10.14,Windows,Kaduna,10.5105,7.4165
+device_0947,user_0745,194.117.162.80,Android,Benin City,6.3382,5.6258
+device_0948,user_0557,197.132.161.56,Android,Port Harcourt,4.8156,7.0498
+device_0948,user_0063,113.90.135.146,Windows,Kano,12.0022,8.5919
+device_0949,user_1253,148.226.109.1,Android,Enugu,6.5247,7.5186
+device_0949,user_0941,160.170.74.161,Android,Lagos,6.5244,3.3792
+device_0950,user_1975,15.115.27.246,Android,Ibadan,7.3775,3.947
+device_0950,user_0248,203.140.234.196,Android,Lagos,6.5244,3.3792
+device_0951,user_1269,222.192.98.223,iOS,Lagos,6.5244,3.3792
+device_0951,user_0939,54.1.21.27,iOS,Lagos,6.5244,3.3792
+device_0952,user_1610,147.11.167.231,iOS,Ibadan,7.3775,3.947
+device_0952,user_0156,92.45.168.76,iOS,Benin City,6.3382,5.6258
+device_0953,user_0734,156.230.243.43,Windows,Enugu,6.5247,7.5186
+device_0953,user_1725,163.243.85.254,Windows,Abuja,9.0579,7.4951
+device_0954,user_0984,176.13.60.83,Android,Lagos,6.5244,3.3792
+device_0954,user_1587,11.98.39.28,iOS,Benin City,6.3382,5.6258
+device_0955,user_1973,216.230.189.140,Android,Kaduna,10.5105,7.4165
+device_0955,user_1111,21.217.215.147,Windows,Kaduna,10.5105,7.4165
+device_0956,user_1336,195.29.0.148,iOS,Benin City,6.3382,5.6258
+device_0956,user_1874,183.0.83.1,iOS,Port Harcourt,4.8156,7.0498
+device_0957,user_1089,177.165.214.62,iOS,Abuja,9.0579,7.4951
+device_0957,user_0661,80.69.209.7,iOS,Lagos,6.5244,3.3792
+device_0958,user_1043,205.96.95.20,Android,Lagos,6.5244,3.3792
+device_0958,user_0032,165.253.59.250,Android,Ibadan,7.3775,3.947
+device_0959,user_1863,137.6.78.74,Windows,Ibadan,7.3775,3.947
+device_0959,user_1816,121.26.196.60,iOS,Ibadan,7.3775,3.947
+device_0960,user_0557,167.89.68.250,Windows,Enugu,6.5247,7.5186
+device_0960,user_0072,185.203.131.49,Windows,Lagos,6.5244,3.3792
+device_0961,user_1889,220.172.143.12,iOS,Lagos,6.5244,3.3792
+device_0961,user_0824,39.192.230.205,Windows,Port Harcourt,4.8156,7.0498
+device_0962,user_1366,41.251.69.92,Windows,Port Harcourt,4.8156,7.0498
+device_0962,user_1156,201.13.216.21,Android,Lagos,6.5244,3.3792
+device_0963,user_1078,198.211.16.39,Windows,Kano,12.0022,8.5919
+device_0963,user_0060,152.219.159.147,Windows,Kano,12.0022,8.5919
+device_0964,user_1880,109.133.225.148,iOS,Kano,12.0022,8.5919
+device_0964,user_1543,181.6.205.111,iOS,Enugu,6.5247,7.5186
+device_0965,user_0271,35.185.70.123,iOS,Kaduna,10.5105,7.4165
+device_0965,user_0245,203.192.19.135,iOS,Ibadan,7.3775,3.947
+device_0966,user_1199,189.38.150.68,Windows,Kano,12.0022,8.5919
+device_0966,user_0627,210.99.83.209,Windows,Enugu,6.5247,7.5186
+device_0967,user_1340,52.211.42.68,Android,Abuja,9.0579,7.4951
+device_0967,user_1806,154.186.254.66,Windows,Benin City,6.3382,5.6258
+device_0968,user_0704,97.237.214.98,iOS,Kano,12.0022,8.5919
+device_0968,user_0661,149.60.122.144,iOS,Abuja,9.0579,7.4951
+device_0969,user_1154,141.111.224.43,iOS,Abuja,9.0579,7.4951
+device_0969,user_1125,18.1.102.12,Windows,Kano,12.0022,8.5919
+device_0970,user_0309,144.137.21.159,iOS,Benin City,6.3382,5.6258
+device_0970,user_1805,219.22.55.108,Windows,Kano,12.0022,8.5919
+device_0971,user_1315,152.254.12.8,Android,Kano,12.0022,8.5919
+device_0971,user_1745,139.198.121.84,Windows,Port Harcourt,4.8156,7.0498
+device_0972,user_0494,15.27.99.50,Android,Ibadan,7.3775,3.947
+device_0972,user_1384,30.125.37.225,Windows,Enugu,6.5247,7.5186
+device_0973,user_0337,222.0.137.231,Windows,Benin City,6.3382,5.6258
+device_0973,user_0578,207.17.91.114,Windows,Port Harcourt,4.8156,7.0498
+device_0974,user_0009,180.72.165.124,Windows,Lagos,6.5244,3.3792
+device_0974,user_0048,207.54.222.113,iOS,Kaduna,10.5105,7.4165
+device_0975,user_1510,175.133.143.136,iOS,Kano,12.0022,8.5919
+device_0975,user_0622,101.190.231.166,iOS,Enugu,6.5247,7.5186
+device_0976,user_1344,46.208.153.22,Windows,Lagos,6.5244,3.3792
+device_0976,user_0730,197.211.38.106,iOS,Ibadan,7.3775,3.947
+device_0977,user_1592,128.114.246.129,Windows,Ibadan,7.3775,3.947
+device_0977,user_0794,45.76.168.183,Windows,Kaduna,10.5105,7.4165
+device_0978,user_0970,112.89.5.26,Windows,Benin City,6.3382,5.6258
+device_0978,user_1648,197.33.149.27,Android,Kano,12.0022,8.5919
+device_0979,user_0132,206.183.111.170,iOS,Port Harcourt,4.8156,7.0498
+device_0979,user_1606,110.11.64.129,iOS,Abuja,9.0579,7.4951
+device_0980,user_0082,133.238.25.138,Windows,Port Harcourt,4.8156,7.0498
+device_0980,user_0056,86.60.135.106,Windows,Kano,12.0022,8.5919
+device_0981,user_0375,216.6.170.179,Windows,Port Harcourt,4.8156,7.0498
+device_0981,user_0348,146.19.177.193,Windows,Benin City,6.3382,5.6258
+device_0982,user_0270,172.56.238.39,Android,Abuja,9.0579,7.4951
+device_0982,user_1506,209.216.53.250,Android,Benin City,6.3382,5.6258
+device_0983,user_0110,169.180.144.248,iOS,Kano,12.0022,8.5919
+device_0983,user_0868,2.125.213.78,iOS,Benin City,6.3382,5.6258
+device_0984,user_0886,8.105.124.169,Windows,Kano,12.0022,8.5919
+device_0984,user_0075,49.111.227.225,iOS,Kano,12.0022,8.5919
+device_0985,user_1181,188.138.244.177,iOS,Abuja,9.0579,7.4951
+device_0985,user_1555,146.192.254.90,Windows,Lagos,6.5244,3.3792
+device_0986,user_1956,185.6.4.142,iOS,Abuja,9.0579,7.4951
+device_0986,user_1666,5.46.240.184,Windows,Ibadan,7.3775,3.947
+device_0987,user_0328,179.187.212.70,Windows,Abuja,9.0579,7.4951
+device_0987,user_0121,86.130.14.142,Windows,Enugu,6.5247,7.5186
+device_0988,user_0040,186.186.14.248,iOS,Kano,12.0022,8.5919
+device_0988,user_1190,72.32.156.202,Android,Lagos,6.5244,3.3792
+device_0989,user_0921,205.227.44.185,Android,Port Harcourt,4.8156,7.0498
+device_0989,user_0641,205.238.105.232,iOS,Benin City,6.3382,5.6258
+device_0990,user_1046,160.242.110.87,Android,Kaduna,10.5105,7.4165
+device_0990,user_0278,206.145.225.50,Windows,Benin City,6.3382,5.6258
+device_0991,user_0762,194.30.32.69,Android,Port Harcourt,4.8156,7.0498
+device_0991,user_0468,56.115.54.85,iOS,Kaduna,10.5105,7.4165
+device_0992,user_1423,222.238.113.35,iOS,Port Harcourt,4.8156,7.0498
+device_0992,user_0008,202.60.188.221,Android,Lagos,6.5244,3.3792
+device_0993,user_0012,197.114.77.60,iOS,Kaduna,10.5105,7.4165
+device_0993,user_0923,29.193.5.56,Android,Ibadan,7.3775,3.947
+device_0994,user_0922,72.147.249.11,iOS,Port Harcourt,4.8156,7.0498
+device_0994,user_1842,215.227.37.208,Android,Abuja,9.0579,7.4951
+device_0995,user_1855,209.194.102.31,Windows,Enugu,6.5247,7.5186
+device_0995,user_1075,200.181.207.132,iOS,Enugu,6.5247,7.5186
+device_0996,user_1232,203.218.127.108,iOS,Enugu,6.5247,7.5186
+device_0996,user_1573,216.154.33.172,Android,Enugu,6.5247,7.5186
+device_0997,user_1635,152.182.153.38,Windows,Lagos,6.5244,3.3792
+device_0997,user_1728,158.114.77.117,Windows,Ibadan,7.3775,3.947
+device_0998,user_1425,203.105.22.15,Android,Benin City,6.3382,5.6258
+device_0998,user_1214,208.154.99.227,Windows,Benin City,6.3382,5.6258
+device_0999,user_1074,33.175.235.214,Android,Ibadan,7.3775,3.947
+device_0999,user_1416,12.194.118.90,Windows,Lagos,6.5244,3.3792
